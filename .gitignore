@@ -1,0 +1,14 @@
+.godot/
+build/
+# Android build template: Godot > Project > Install Android Build Template recreates it
+android/
+# Blender output: rebuilt with tools/blender (see its README)
+art_src/renders/
+__pycache__/
+*.apk
+*.aab
+*.zip
+*.tmp
+# never commit signing keys
+*.keystore
+*.jks

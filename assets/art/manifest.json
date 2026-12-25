@@ -1,0 +1,4033 @@
+{
+ "format": 1,
+ "sources": {
+  "throttle-trails": {
+   "title": "Throttle Trails original art",
+   "author": "Throttle Trails team",
+   "license": "original",
+   "notes": "Modelled procedurally in Blender by tools/blender/*.py from the game's own rig (assets/art/rig.json) and colours. No third-party meshes, textures or animations."
+  }
+ },
+ "assets": {
+  "backdrop.bay_L0": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/bay_L0.png",
+   "sha256": "67d7808e6d3239bcf60790cc613d5041eff3b816903abfaefb5edc07e498e953",
+   "blend_script": "tools/blender/render_parts.py backdrop:bay",
+   "px_per_unit": 0.45,
+   "parts": {
+    "bay_L0": {
+     "rect": [
+      0,
+      0,
+      1170,
+      387
+     ],
+     "origin": [
+      0.0,
+      -550.0
+     ],
+     "ppu": 0.45
+    }
+   }
+  },
+  "backdrop.bay_L1": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/bay_L1.png",
+   "sha256": "b80bc73782afb0053dc6fbeb00256e89bf9d487557c8efc0ff2008b024935b23",
+   "blend_script": "tools/blender/render_parts.py backdrop:bay",
+   "px_per_unit": 0.55,
+   "parts": {
+    "bay_L1": {
+     "rect": [
+      0,
+      0,
+      1430,
+      473
+     ],
+     "origin": [
+      0.0,
+      -470.0
+     ],
+     "ppu": 0.55
+    }
+   }
+  },
+  "backdrop.bay_L2": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/bay_L2.png",
+   "sha256": "fc0e995ae5a763863b4fef9df085ab10a1a51f29157261953ecb9aa9a32dcb7f",
+   "blend_script": "tools/blender/render_parts.py backdrop:bay",
+   "px_per_unit": 0.7,
+   "parts": {
+    "bay_L2": {
+     "rect": [
+      0,
+      0,
+      1820,
+      602
+     ],
+     "origin": [
+      0.0,
+      -390.0
+     ],
+     "ppu": 0.7
+    }
+   }
+  },
+  "backdrop.bay_L3": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/bay_L3.png",
+   "sha256": "e730cfb554957aaf6e3bec7f35318dd4d5593dace1a172cf3239bb4736d778f4",
+   "blend_script": "tools/blender/render_parts.py backdrop:bay",
+   "px_per_unit": 0.85,
+   "parts": {
+    "bay_L3": {
+     "rect": [
+      0,
+      0,
+      2210,
+      731
+     ],
+     "origin": [
+      0.0,
+      -300.0
+     ],
+     "ppu": 0.85
+    }
+   }
+  },
+  "backdrop.canyon_L0": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/canyon_L0.png",
+   "sha256": "ff48f0339651aa83468204360b2c935459e351afd02e1e96df70280b8e792dfc",
+   "blend_script": "tools/blender/render_parts.py backdrop:canyon",
+   "px_per_unit": 0.45,
+   "parts": {
+    "canyon_L0": {
+     "rect": [
+      0,
+      0,
+      1170,
+      387
+     ],
+     "origin": [
+      0.0,
+      -550.0
+     ],
+     "ppu": 0.45
+    }
+   }
+  },
+  "backdrop.canyon_L1": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/canyon_L1.png",
+   "sha256": "ddc3ff7d3fef929fdd54cceec3fcc4caf5eaf80cefb59657182bc15b4586acca",
+   "blend_script": "tools/blender/render_parts.py backdrop:canyon",
+   "px_per_unit": 0.55,
+   "parts": {
+    "canyon_L1": {
+     "rect": [
+      0,
+      0,
+      1430,
+      473
+     ],
+     "origin": [
+      0.0,
+      -470.0
+     ],
+     "ppu": 0.55
+    }
+   }
+  },
+  "backdrop.canyon_L2": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/canyon_L2.png",
+   "sha256": "fd0863af977b2bae251f315a73e0f34efd02ec267d78aa66e0c8aa095aadd6e7",
+   "blend_script": "tools/blender/render_parts.py backdrop:canyon",
+   "px_per_unit": 0.7,
+   "parts": {
+    "canyon_L2": {
+     "rect": [
+      0,
+      0,
+      1820,
+      602
+     ],
+     "origin": [
+      0.0,
+      -390.0
+     ],
+     "ppu": 0.7
+    }
+   }
+  },
+  "backdrop.canyon_L3": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/canyon_L3.png",
+   "sha256": "a9c357f37d3164400715d0436dade6656a554f4afc6d14ee4e8520447e038429",
+   "blend_script": "tools/blender/render_parts.py backdrop:canyon",
+   "px_per_unit": 0.85,
+   "parts": {
+    "canyon_L3": {
+     "rect": [
+      0,
+      0,
+      2210,
+      731
+     ],
+     "origin": [
+      0.0,
+      -300.0
+     ],
+     "ppu": 0.85
+    }
+   }
+  },
+  "backdrop.frost_L0": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/frost_L0.png",
+   "sha256": "c6084e6e6c03aa084090d534b60543bb9f27b81b5ccd1e8ad96b529d4c852e0f",
+   "blend_script": "tools/blender/render_parts.py backdrop:frost",
+   "px_per_unit": 0.45,
+   "parts": {
+    "frost_L0": {
+     "rect": [
+      0,
+      0,
+      1170,
+      387
+     ],
+     "origin": [
+      0.0,
+      -550.0
+     ],
+     "ppu": 0.45
+    }
+   }
+  },
+  "backdrop.frost_L1": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/frost_L1.png",
+   "sha256": "ca09f1ed29c94e60e8747e9fda3a72405485b97b79d1b267b225fd01c39e5e94",
+   "blend_script": "tools/blender/render_parts.py backdrop:frost",
+   "px_per_unit": 0.55,
+   "parts": {
+    "frost_L1": {
+     "rect": [
+      0,
+      0,
+      1430,
+      473
+     ],
+     "origin": [
+      0.0,
+      -470.0
+     ],
+     "ppu": 0.55
+    }
+   }
+  },
+  "backdrop.frost_L2": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/frost_L2.png",
+   "sha256": "6100e1388ea4722494d4b3aa0c6b2bbae923d972faf948a414ce27ae07f50811",
+   "blend_script": "tools/blender/render_parts.py backdrop:frost",
+   "px_per_unit": 0.7,
+   "parts": {
+    "frost_L2": {
+     "rect": [
+      0,
+      0,
+      1820,
+      602
+     ],
+     "origin": [
+      0.0,
+      -390.0
+     ],
+     "ppu": 0.7
+    }
+   }
+  },
+  "backdrop.frost_L3": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/frost_L3.png",
+   "sha256": "cbe932e55e80c51b026009e5ca78e67e4945356697213859c9c4f23314160a5f",
+   "blend_script": "tools/blender/render_parts.py backdrop:frost",
+   "px_per_unit": 0.85,
+   "parts": {
+    "frost_L3": {
+     "rect": [
+      0,
+      0,
+      2210,
+      731
+     ],
+     "origin": [
+      0.0,
+      -300.0
+     ],
+     "ppu": 0.85
+    }
+   }
+  },
+  "backdrop.moon_L0": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/moon_L0.png",
+   "sha256": "f13426df45abe2e9b7af0176ce616f82105a206708b69022041e3c7d53ff68bd",
+   "blend_script": "tools/blender/render_parts.py backdrop:moon",
+   "px_per_unit": 0.45,
+   "parts": {
+    "moon_L0": {
+     "rect": [
+      0,
+      0,
+      1170,
+      387
+     ],
+     "origin": [
+      0.0,
+      -550.0
+     ],
+     "ppu": 0.45
+    }
+   }
+  },
+  "backdrop.moon_L1": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/moon_L1.png",
+   "sha256": "485ceb194944a7cf1d2c30fb31f964ddb68bcd1f01fe3fdd59a5a15d380153fa",
+   "blend_script": "tools/blender/render_parts.py backdrop:moon",
+   "px_per_unit": 0.55,
+   "parts": {
+    "moon_L1": {
+     "rect": [
+      0,
+      0,
+      1430,
+      473
+     ],
+     "origin": [
+      0.0,
+      -470.0
+     ],
+     "ppu": 0.55
+    }
+   }
+  },
+  "backdrop.moon_L2": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/moon_L2.png",
+   "sha256": "4513794181a869836c6641dbd730100fd233f8777c088685e57928744db005d9",
+   "blend_script": "tools/blender/render_parts.py backdrop:moon",
+   "px_per_unit": 0.7,
+   "parts": {
+    "moon_L2": {
+     "rect": [
+      0,
+      0,
+      1820,
+      602
+     ],
+     "origin": [
+      0.0,
+      -390.0
+     ],
+     "ppu": 0.7
+    }
+   }
+  },
+  "backdrop.moon_L3": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/moon_L3.png",
+   "sha256": "8717fa642e28523feab5bb3955f6bd3104d8b6277be9aa94e50e53ec586c6cf5",
+   "blend_script": "tools/blender/render_parts.py backdrop:moon",
+   "px_per_unit": 0.85,
+   "parts": {
+    "moon_L3": {
+     "rect": [
+      0,
+      0,
+      2210,
+      731
+     ],
+     "origin": [
+      0.0,
+      -300.0
+     ],
+     "ppu": 0.85
+    }
+   }
+  },
+  "backdrop.neon_L0": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/neon_L0.png",
+   "sha256": "1eb405afedb054513b9963864799a1c6fca7929fb13d7808451181059c098560",
+   "blend_script": "tools/blender/render_parts.py backdrop:neon",
+   "px_per_unit": 0.45,
+   "parts": {
+    "neon_L0": {
+     "rect": [
+      0,
+      0,
+      1170,
+      387
+     ],
+     "origin": [
+      0.0,
+      -550.0
+     ],
+     "ppu": 0.45
+    }
+   }
+  },
+  "backdrop.neon_L1": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/neon_L1.png",
+   "sha256": "d3be47b96ad26c1c6e362c31ee4dc7505095c93a62945ce652ca6c5a6862d17a",
+   "blend_script": "tools/blender/render_parts.py backdrop:neon",
+   "px_per_unit": 0.55,
+   "parts": {
+    "neon_L1": {
+     "rect": [
+      0,
+      0,
+      1430,
+      473
+     ],
+     "origin": [
+      0.0,
+      -470.0
+     ],
+     "ppu": 0.55
+    }
+   }
+  },
+  "backdrop.neon_L2": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/neon_L2.png",
+   "sha256": "23c6dc7204892ef89cc10459f755b203c8cf95c7436525f81c32bb8f94801016",
+   "blend_script": "tools/blender/render_parts.py backdrop:neon",
+   "px_per_unit": 0.7,
+   "parts": {
+    "neon_L2": {
+     "rect": [
+      0,
+      0,
+      1820,
+      602
+     ],
+     "origin": [
+      0.0,
+      -390.0
+     ],
+     "ppu": 0.7
+    }
+   }
+  },
+  "backdrop.neon_L3": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/neon_L3.png",
+   "sha256": "db97c1383f5ed18a4f5cf7b8681d5f3f68552fe64597c6c5126a8106fa1c6ebc",
+   "blend_script": "tools/blender/render_parts.py backdrop:neon",
+   "px_per_unit": 0.85,
+   "parts": {
+    "neon_L3": {
+     "rect": [
+      0,
+      0,
+      2210,
+      731
+     ],
+     "origin": [
+      0.0,
+      -300.0
+     ],
+     "ppu": 0.85
+    }
+   }
+  },
+  "backdrop.spooky_L0": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/spooky_L0.png",
+   "sha256": "9d4183f4466bd7d9642b79401cdd0d9aa3b4c7d32766d843a5ebb29806e82eb1",
+   "blend_script": "tools/blender/render_parts.py backdrop:spooky",
+   "px_per_unit": 0.45,
+   "parts": {
+    "spooky_L0": {
+     "rect": [
+      0,
+      0,
+      1170,
+      387
+     ],
+     "origin": [
+      0.0,
+      -550.0
+     ],
+     "ppu": 0.45
+    }
+   }
+  },
+  "backdrop.spooky_L1": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/spooky_L1.png",
+   "sha256": "5e1b337f57c32c3a279fa0ce391d59d94056c275ca38cabd617ab353b6163dc3",
+   "blend_script": "tools/blender/render_parts.py backdrop:spooky",
+   "px_per_unit": 0.55,
+   "parts": {
+    "spooky_L1": {
+     "rect": [
+      0,
+      0,
+      1430,
+      473
+     ],
+     "origin": [
+      0.0,
+      -470.0
+     ],
+     "ppu": 0.55
+    }
+   }
+  },
+  "backdrop.spooky_L2": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/spooky_L2.png",
+   "sha256": "b0e96b8ebed8e05d01cce86bb9ff12ad4cd4a3deeaa3fd73bbf9142077c64f06",
+   "blend_script": "tools/blender/render_parts.py backdrop:spooky",
+   "px_per_unit": 0.7,
+   "parts": {
+    "spooky_L2": {
+     "rect": [
+      0,
+      0,
+      1820,
+      602
+     ],
+     "origin": [
+      0.0,
+      -390.0
+     ],
+     "ppu": 0.7
+    }
+   }
+  },
+  "backdrop.spooky_L3": {
+   "kind": "backdrop",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/backdrop/spooky_L3.png",
+   "sha256": "65462a393feebb39160d65ae9f04aec26e49709886fe9b2c4bf48dc29f57fbcb",
+   "blend_script": "tools/blender/render_parts.py backdrop:spooky",
+   "px_per_unit": 0.85,
+   "parts": {
+    "spooky_L3": {
+     "rect": [
+      0,
+      0,
+      2210,
+      731
+     ],
+     "origin": [
+      0.0,
+      -300.0
+     ],
+     "ppu": 0.85
+    }
+   }
+  },
+  "bike.bolt": {
+   "kind": "bike",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/bikes/bolt.png",
+   "sha256": "5eb01f3e7db617e106bd034750286ca78317da312d805f6f65979f5087e76a27",
+   "blend_script": "tools/blender/render_parts.py bike:bolt",
+   "px_per_unit": 4.0,
+   "parts": {
+    "fork_lower": {
+     "rect": [
+      616,
+      0,
+      83,
+      133
+     ],
+     "origin": [
+      31.5,
+      -9.0
+     ]
+    },
+    "fork_upper": {
+     "rect": [
+      430,
+      0,
+      95,
+      147
+     ],
+     "origin": [
+      20.75,
+      -30.5
+     ]
+    },
+    "frame": {
+     "rect": [
+      0,
+      0,
+      428,
+      217
+     ],
+     "origin": [
+      -71.75,
+      -38.0
+     ]
+    },
+    "shock": {
+     "rect": [
+      527,
+      0,
+      87,
+      138
+     ],
+     "origin": [
+      -34.75,
+      -17.0
+     ]
+    },
+    "swingarm": {
+     "rect": [
+      701,
+      0,
+      194,
+      98
+     ],
+     "origin": [
+      -52.5,
+      0.0
+     ]
+    }
+   }
+  },
+  "bike.comet": {
+   "kind": "bike",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/bikes/comet.png",
+   "sha256": "37288d575ab4da7a0a3b539b8af451ef3d3dba1106867a863efde60d3dad2bfb",
+   "blend_script": "tools/blender/render_parts.py bike:comet",
+   "px_per_unit": 4.0,
+   "parts": {
+    "fork_lower": {
+     "rect": [
+      635,
+      0,
+      90,
+      130
+     ],
+     "origin": [
+      29.75,
+      -8.25
+     ]
+    },
+    "fork_upper": {
+     "rect": [
+      432,
+      0,
+      103,
+      143
+     ],
+     "origin": [
+      20.75,
+      -22.5
+     ]
+    },
+    "frame": {
+     "rect": [
+      0,
+      0,
+      430,
+      220
+     ],
+     "origin": [
+      -60.25,
+      -36.0
+     ]
+    },
+    "shock": {
+     "rect": [
+      537,
+      0,
+      96,
+      138
+     ],
+     "origin": [
+      -33.0,
+      -17.0
+     ]
+    },
+    "swingarm": {
+     "rect": [
+      727,
+      0,
+      210,
+      98
+     ],
+     "origin": [
+      -52.5,
+      0.0
+     ]
+    }
+   }
+  },
+  "bike.dusty": {
+   "kind": "bike",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/bikes/dusty.png",
+   "sha256": "f4f04ffed6e1b699a9f58b55d5cea953240c51278868952d686f2271a68686d8",
+   "blend_script": "tools/blender/render_parts.py bike:dusty",
+   "px_per_unit": 4.0,
+   "parts": {
+    "fork_lower": {
+     "rect": [
+      746,
+      0,
+      79,
+      135
+     ],
+     "origin": [
+      32.5,
+      -9.5
+     ]
+    },
+    "fork_upper": {
+     "rect": [
+      560,
+      0,
+      91,
+      149
+     ],
+     "origin": [
+      22.75,
+      -30.5
+     ]
+    },
+    "frame": {
+     "rect": [
+      0,
+      0,
+      558,
+      235
+     ],
+     "origin": [
+      -75.75,
+      -38.0
+     ]
+    },
+    "shock": {
+     "rect": [
+      653,
+      0,
+      91,
+      146
+     ],
+     "origin": [
+      -33.75,
+      -19.0
+     ]
+    },
+    "swingarm": {
+     "rect": [
+      0,
+      237,
+      202,
+      98
+     ],
+     "origin": [
+      -52.5,
+      0.0
+     ]
+    }
+   }
+  },
+  "bike.frosty": {
+   "kind": "bike",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/bikes/frosty.png",
+   "sha256": "10342af7fdac236c5a7928f3c1a7c208d73ec1fd70175bfed3c58a481742571c",
+   "blend_script": "tools/blender/render_parts.py bike:frosty",
+   "px_per_unit": 4.0,
+   "parts": {
+    "fork_lower": {
+     "rect": [
+      746,
+      0,
+      79,
+      135
+     ],
+     "origin": [
+      32.5,
+      -9.5
+     ]
+    },
+    "fork_upper": {
+     "rect": [
+      560,
+      0,
+      91,
+      149
+     ],
+     "origin": [
+      22.75,
+      -30.5
+     ]
+    },
+    "frame": {
+     "rect": [
+      0,
+      0,
+      558,
+      235
+     ],
+     "origin": [
+      -75.75,
+      -38.0
+     ]
+    },
+    "shock": {
+     "rect": [
+      653,
+      0,
+      91,
+      146
+     ],
+     "origin": [
+      -33.75,
+      -19.0
+     ]
+    },
+    "swingarm": {
+     "rect": [
+      0,
+      237,
+      202,
+      98
+     ],
+     "origin": [
+      -52.5,
+      0.0
+     ]
+    }
+   }
+  },
+  "bike.lunar": {
+   "kind": "bike",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/bikes/lunar.png",
+   "sha256": "cf330349e400c0527dc3e576c654ee2b1a43696eadf19a6689e2daa99d734703",
+   "blend_script": "tools/blender/render_parts.py bike:lunar",
+   "px_per_unit": 4.0,
+   "parts": {
+    "fork_lower": {
+     "rect": [
+      613,
+      0,
+      84,
+      133
+     ],
+     "origin": [
+      31.25,
+      -9.0
+     ]
+    },
+    "fork_upper": {
+     "rect": [
+      425,
+      0,
+      97,
+      146
+     ],
+     "origin": [
+      20.75,
+      -28.5
+     ]
+    },
+    "frame": {
+     "rect": [
+      0,
+      0,
+      423,
+      206
+     ],
+     "origin": [
+      -71.25,
+      -47.5
+     ]
+    },
+    "shock": {
+     "rect": [
+      524,
+      0,
+      87,
+      135
+     ],
+     "origin": [
+      -34.75,
+      -17.0
+     ]
+    },
+    "swingarm": {
+     "rect": [
+      699,
+      0,
+      194,
+      106
+     ],
+     "origin": [
+      -52.5,
+      -2.0
+     ]
+    }
+   }
+  },
+  "bike.pizza": {
+   "kind": "bike",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/bikes/pizza.png",
+   "sha256": "436036190bc8f7e5ae3c4a943357f9093c9939f5fccc4d8abf88cc4d89a17285",
+   "blend_script": "tools/blender/render_parts.py bike:pizza",
+   "px_per_unit": 4.0,
+   "parts": {
+    "fork_lower": {
+     "rect": [
+      638,
+      0,
+      78,
+      135
+     ],
+     "origin": [
+      32.75,
+      -9.5
+     ]
+    },
+    "fork_upper": {
+     "rect": [
+      546,
+      0,
+      90,
+      149
+     ],
+     "origin": [
+      22.75,
+      -32.5
+     ]
+    },
+    "frame": {
+     "rect": [
+      0,
+      0,
+      544,
+      258
+     ],
+     "origin": [
+      -76.25,
+      -52.25
+     ]
+    },
+    "swingarm": {
+     "rect": [
+      718,
+      0,
+      124,
+      84
+     ],
+     "origin": [
+      -51.75,
+      2.75
+     ]
+    }
+   }
+  },
+  "bike.thunder": {
+   "kind": "bike",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/bikes/thunder.png",
+   "sha256": "01b0a4dedd0f7a2b1c52cc1379837e77d31c816421b3411018bf10e52fcf6453",
+   "blend_script": "tools/blender/render_parts.py bike:thunder",
+   "px_per_unit": 4.0,
+   "parts": {
+    "fork_lower": {
+     "rect": [
+      508,
+      0,
+      84,
+      133
+     ],
+     "origin": [
+      31.25,
+      -9.0
+     ]
+    },
+    "fork_upper": {
+     "rect": [
+      410,
+      0,
+      96,
+      146
+     ],
+     "origin": [
+      14.75,
+      -42.5
+     ]
+    },
+    "frame": {
+     "rect": [
+      0,
+      0,
+      408,
+      281
+     ],
+     "origin": [
+      -71.75,
+      -50.0
+     ]
+    },
+    "swingarm": {
+     "rect": [
+      594,
+      0,
+      172,
+      84
+     ],
+     "origin": [
+      -51.75,
+      2.75
+     ]
+    }
+   }
+  },
+  "bike.zippy": {
+   "kind": "bike",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/bikes/zippy.png",
+   "sha256": "be9ca5788c2d23d5a6bbdb92fe721d5a71d5010b692830a0c964b7f87cbd1147",
+   "blend_script": "tools/blender/render_parts.py bike:zippy",
+   "px_per_unit": 4.0,
+   "parts": {
+    "fork_lower": {
+     "rect": [
+      593,
+      0,
+      78,
+      135
+     ],
+     "origin": [
+      32.75,
+      -9.5
+     ]
+    },
+    "fork_upper": {
+     "rect": [
+      501,
+      0,
+      90,
+      149
+     ],
+     "origin": [
+      22.75,
+      -32.5
+     ]
+    },
+    "frame": {
+     "rect": [
+      0,
+      0,
+      499,
+      209
+     ],
+     "origin": [
+      -65.0,
+      -40.0
+     ]
+    },
+    "swingarm": {
+     "rect": [
+      673,
+      0,
+      124,
+      84
+     ],
+     "origin": [
+      -51.75,
+      2.75
+     ]
+    }
+   }
+  },
+  "flip.boom": {
+   "kind": "flip",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/fx/flip_boom.png",
+   "sha256": "d82af6c9e1167c6f8ad9c8fe0e6d884f9539b5cec9240c75b54314dad2baaff4",
+   "blend_script": "tools/blender/render_parts.py props:flip",
+   "px_per_unit": 1.4,
+   "parts": {
+    "boom": {
+     "rect": [
+      0,
+      0,
+      2016,
+      252
+     ],
+     "origin": [
+      -90.0,
+      -110.0
+     ],
+     "ppu": 1.4,
+     "frames": 8
+    }
+   }
+  },
+  "flip.burst": {
+   "kind": "flip",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/fx/flip_burst.png",
+   "sha256": "9fcd1ef9f34cdb5c9ac715ac7cbf8cda12e24c1938e522227c2c964874400a03",
+   "blend_script": "tools/blender/render_parts.py props:flip",
+   "px_per_unit": 1.3,
+   "parts": {
+    "burst": {
+     "rect": [
+      0,
+      0,
+      1820,
+      260
+     ],
+     "origin": [
+      -100.0,
+      -100.0
+     ],
+     "ppu": 1.3,
+     "frames": 7
+    }
+   }
+  },
+  "flip.dustring": {
+   "kind": "flip",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/fx/flip_dustring.png",
+   "sha256": "bb0a596a959b1921531d61710ac3cfe0f8089f8654e7b9636e9cf0a8bd6b75ad",
+   "blend_script": "tools/blender/render_parts.py props:flip",
+   "px_per_unit": 1.1,
+   "parts": {
+    "dustring": {
+     "rect": [
+      0,
+      0,
+      2310,
+      99
+     ],
+     "origin": [
+      -150.0,
+      -70.0
+     ],
+     "ppu": 1.1,
+     "frames": 7
+    }
+   }
+  },
+  "fx.chunk": {
+   "kind": "fx",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/fx/chunk.png",
+   "sha256": "72bb85f09dd6fc5fb53c95e051b3886933047bba1b947ef2f2359c757f8e2946",
+   "blend_script": "tools/blender/render_parts.py props:fx",
+   "px_per_unit": 8,
+   "parts": {
+    "chunk": {
+     "rect": [
+      0,
+      0,
+      144,
+      144
+     ],
+     "origin": [
+      -9,
+      -9
+     ],
+     "ppu": 8
+    }
+   }
+  },
+  "fx.drop": {
+   "kind": "fx",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/fx/drop.png",
+   "sha256": "9d1e84205779d010a9d42ebd1b3acd565b1bd3145dcb299df25d450bc9ee2abf",
+   "blend_script": "tools/blender/render_parts.py props:fx",
+   "px_per_unit": 8,
+   "parts": {
+    "drop": {
+     "rect": [
+      0,
+      0,
+      144,
+      144
+     ],
+     "origin": [
+      -9,
+      -9
+     ],
+     "ppu": 8
+    }
+   }
+  },
+  "fx.paper": {
+   "kind": "fx",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/fx/paper.png",
+   "sha256": "6b6b013a08c8af0d4613cfe00d96801ff103c53619f7bb74d4a61e2f202f312f",
+   "blend_script": "tools/blender/render_parts.py props:fx",
+   "px_per_unit": 8,
+   "parts": {
+    "paper": {
+     "rect": [
+      0,
+      0,
+      144,
+      144
+     ],
+     "origin": [
+      -9,
+      -9
+     ],
+     "ppu": 8
+    }
+   }
+  },
+  "fx.puff": {
+   "kind": "fx",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/fx/puff.png",
+   "sha256": "8e73e67c355c8cfdb4074c6f24ba58540eb4fbec247b818a60b3b634ae576418",
+   "blend_script": "tools/blender/render_parts.py props:fx",
+   "px_per_unit": 8,
+   "parts": {
+    "puff": {
+     "rect": [
+      0,
+      0,
+      144,
+      144
+     ],
+     "origin": [
+      -9,
+      -9
+     ],
+     "ppu": 8
+    }
+   }
+  },
+  "fx.spark": {
+   "kind": "fx",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/fx/spark.png",
+   "sha256": "e6ac15f3db10d1732ec24b37adf98a163663be2a74463d8cace64488d7588b63",
+   "blend_script": "tools/blender/render_parts.py props:fx",
+   "px_per_unit": 8,
+   "parts": {
+    "spark": {
+     "rect": [
+      0,
+      0,
+      144,
+      144
+     ],
+     "origin": [
+      -9,
+      -9
+     ],
+     "ppu": 8
+    }
+   }
+  },
+  "fx.star": {
+   "kind": "fx",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/fx/star.png",
+   "sha256": "5efd6732ce66cace6c1de8f2fa2ad0831b88ab6975f1253cb7aebe8b4ea2300a",
+   "blend_script": "tools/blender/render_parts.py props:fx",
+   "px_per_unit": 8,
+   "parts": {
+    "star": {
+     "rect": [
+      0,
+      0,
+      144,
+      144
+     ],
+     "origin": [
+      -9,
+      -9
+     ],
+     "ppu": 8
+    }
+   }
+  },
+  "ground.bay": {
+   "kind": "ground",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/ground/bay_tile.png",
+   "sha256": "52ce1ef5fcc32c17ab3a12470c8d0f36c288708b2be0872ddb7d0cf507b6226f",
+   "blend_script": "tools/blender/render_parts.py ground:bay",
+   "px_per_unit": 0.8,
+   "parts": {
+    "bay_tile": {
+     "rect": [
+      0,
+      0,
+      512,
+      512
+     ],
+     "origin": [
+      0.0,
+      0.0
+     ],
+     "ppu": 0.8
+    }
+   }
+  },
+  "ground.canyon": {
+   "kind": "ground",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/ground/canyon_tile.png",
+   "sha256": "7672ec860f9d3f68991f7332b912ec9f9bcd85a78485dd9fe7fc290a9b67e5fb",
+   "blend_script": "tools/blender/render_parts.py ground:canyon",
+   "px_per_unit": 0.8,
+   "parts": {
+    "canyon_tile": {
+     "rect": [
+      0,
+      0,
+      512,
+      512
+     ],
+     "origin": [
+      0.0,
+      0.0
+     ],
+     "ppu": 0.8
+    }
+   }
+  },
+  "ground.frost": {
+   "kind": "ground",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/ground/frost_tile.png",
+   "sha256": "33458e1b870e86316129a555bc671e3c004caa0111ea442822d28d772ec01d7e",
+   "blend_script": "tools/blender/render_parts.py ground:frost",
+   "px_per_unit": 0.8,
+   "parts": {
+    "frost_tile": {
+     "rect": [
+      0,
+      0,
+      512,
+      512
+     ],
+     "origin": [
+      0.0,
+      0.0
+     ],
+     "ppu": 0.8
+    }
+   }
+  },
+  "ground.moon": {
+   "kind": "ground",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/ground/moon_tile.png",
+   "sha256": "763c513f041955f68ba7bee6235dabf069c58f79c2f3a911f3f0d929bea9b03d",
+   "blend_script": "tools/blender/render_parts.py ground:moon",
+   "px_per_unit": 0.8,
+   "parts": {
+    "moon_tile": {
+     "rect": [
+      0,
+      0,
+      512,
+      512
+     ],
+     "origin": [
+      0.0,
+      0.0
+     ],
+     "ppu": 0.8
+    }
+   }
+  },
+  "ground.neon": {
+   "kind": "ground",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/ground/neon_tile.png",
+   "sha256": "e03940b0f343f3096b0fa1c87b51d621802974c15f80f427f329f45d55ed3b03",
+   "blend_script": "tools/blender/render_parts.py ground:neon",
+   "px_per_unit": 0.8,
+   "parts": {
+    "neon_tile": {
+     "rect": [
+      0,
+      0,
+      512,
+      512
+     ],
+     "origin": [
+      0.0,
+      0.0
+     ],
+     "ppu": 0.8
+    }
+   }
+  },
+  "ground.spooky": {
+   "kind": "ground",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/ground/spooky_tile.png",
+   "sha256": "870dc695f5e3d7e7921f2482b6525ecbb11352b1b00dba2d9f8d9e2b68b95a8d",
+   "blend_script": "tools/blender/render_parts.py ground:spooky",
+   "px_per_unit": 0.8,
+   "parts": {
+    "spooky_tile": {
+     "rect": [
+      0,
+      0,
+      512,
+      512
+     ],
+     "origin": [
+      0.0,
+      0.0
+     ],
+     "ppu": 0.8
+    }
+   }
+  },
+  "props.big": {
+   "kind": "props",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/props/big.png",
+   "sha256": "92de7119403d9a258ca10594c91be2c96b7cff2f113fd58eecc367afd2f6e489",
+   "blend_script": "tools/blender/render_parts.py props:big",
+   "px_per_unit": 4,
+   "parts": {
+    "finish": {
+     "rect": [
+      696,
+      0,
+      534,
+      511
+     ],
+     "origin": [
+      -133.5,
+      -243.5
+     ],
+     "ppu": 2
+    },
+    "stonewheel": {
+     "rect": [
+      0,
+      0,
+      694,
+      694
+     ],
+     "origin": [
+      -173.5,
+      -173.5
+     ],
+     "ppu": 2
+    }
+   }
+  },
+  "props.core": {
+   "kind": "props",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/props/core.png",
+   "sha256": "74c07e9462b6dfcb0b66dcdf134734f1ab5623d9ca67efdc5aff6a084b4d95e8",
+   "blend_script": "tools/blender/render_parts.py props:core",
+   "px_per_unit": 4,
+   "parts": {
+    "barrel": {
+     "rect": [
+      1201,
+      708,
+      210,
+      210
+     ],
+     "origin": [
+      -26.25,
+      -26.25
+     ],
+     "ppu": 4
+    },
+    "boost": {
+     "rect": [
+      1334,
+      1002,
+      514,
+      66
+     ],
+     "origin": [
+      -64.25,
+      -12.25
+     ],
+     "ppu": 4
+    },
+    "cannon_barrel": {
+     "rect": [
+      554,
+      708,
+      645,
+      214
+     ],
+     "origin": [
+      -47.25,
+      -26.75
+     ],
+     "ppu": 4
+    },
+    "cannon_base": {
+     "rect": [
+      1413,
+      708,
+      356,
+      200
+     ],
+     "origin": [
+      -47.5,
+      -46.0
+     ],
+     "ppu": 4
+    },
+    "checkpoint": {
+     "rect": [
+      697,
+      0,
+      100,
+      469
+     ],
+     "origin": [
+      -16.6667,
+      -151.6667
+     ],
+     "ppu": 3
+    },
+    "coin": {
+     "rect": [
+      376,
+      1002,
+      138,
+      138
+     ],
+     "origin": [
+      -17.25,
+      -17.25
+     ],
+     "ppu": 4
+    },
+    "crate": {
+     "rect": [
+      196,
+      1002,
+      178,
+      178
+     ],
+     "origin": [
+      -22.25,
+      -22.25
+     ],
+     "ppu": 4
+    },
+    "gate": {
+     "rect": [
+      0,
+      0,
+      118,
+      706
+     ],
+     "origin": [
+      -19.6667,
+      -232.6667
+     ],
+     "ppu": 3
+    },
+    "icicle": {
+     "rect": [
+      294,
+      708,
+      110,
+      267
+     ],
+     "origin": [
+      -13.75,
+      -2.25
+     ],
+     "ppu": 4
+    },
+    "nitro_can": {
+     "rect": [
+      406,
+      708,
+      146,
+      242
+     ],
+     "origin": [
+      -18.25,
+      -38.25
+     ],
+     "ppu": 4
+    },
+    "pumpkin": {
+     "rect": [
+      0,
+      1002,
+      194,
+      187
+     ],
+     "origin": [
+      -24.25,
+      -29.25
+     ],
+     "ppu": 4
+    },
+    "rock": {
+     "rect": [
+      120,
+      0,
+      503,
+      488
+     ],
+     "origin": [
+      -63.0,
+      -61.25
+     ],
+     "ppu": 4
+    },
+    "saw": {
+     "rect": [
+      1475,
+      0,
+      334,
+      334
+     ],
+     "origin": [
+      -41.75,
+      -41.75
+     ],
+     "ppu": 4
+    },
+    "sign": {
+     "rect": [
+      1241,
+      0,
+      232,
+      356
+     ],
+     "origin": [
+      -38.6667,
+      -114.6667
+     ],
+     "ppu": 3
+    },
+    "snowball": {
+     "rect": [
+      0,
+      708,
+      292,
+      292
+     ],
+     "origin": [
+      -48.6667,
+      -48.6667
+     ],
+     "ppu": 3
+    },
+    "spike": {
+     "rect": [
+      516,
+      1002,
+      96,
+      119
+     ],
+     "origin": [
+      -2.0,
+      -27.5
+     ],
+     "ppu": 4
+    },
+    "spring_base": {
+     "rect": [
+      639,
+      1191,
+      322,
+      50
+     ],
+     "origin": [
+      -40.25,
+      -10.25
+     ],
+     "ppu": 4
+    },
+    "spring_top": {
+     "rect": [
+      0,
+      1191,
+      345,
+      66
+     ],
+     "origin": [
+      -44.0,
+      -8.25
+     ],
+     "ppu": 4
+    },
+    "switch_base": {
+     "rect": [
+      347,
+      1191,
+      290,
+      62
+     ],
+     "origin": [
+      -36.25,
+      -11.25
+     ],
+     "ppu": 4
+    },
+    "switch_cap": {
+     "rect": [
+      614,
+      1002,
+      218,
+      106
+     ],
+     "origin": [
+      -27.25,
+      -13.25
+     ],
+     "ppu": 4
+    },
+    "tnt": {
+     "rect": [
+      1771,
+      708,
+      200,
+      194
+     ],
+     "origin": [
+      -25.0,
+      -24.25
+     ],
+     "ppu": 4
+    },
+    "torch": {
+     "rect": [
+      625,
+      0,
+      70,
+      476
+     ],
+     "origin": [
+      -11.6667,
+      -154.6667
+     ],
+     "ppu": 3
+    },
+    "wreck_ball": {
+     "rect": [
+      799,
+      0,
+      440,
+      440
+     ],
+     "origin": [
+      -55.0,
+      -55.0
+     ],
+     "ppu": 4
+    },
+    "wreck_beam": {
+     "rect": [
+      834,
+      1002,
+      498,
+      98
+     ],
+     "origin": [
+      -62.25,
+      -16.25
+     ],
+     "ppu": 4
+    }
+   }
+  },
+  "props.deco": {
+   "kind": "props",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/props/deco.png",
+   "sha256": "b34a590897855937b8db6e53d7f1dd59b6029c03938bcbc8f756f404ebe85e8c",
+   "blend_script": "tools/blender/render_parts.py props:deco",
+   "px_per_unit": 4,
+   "parts": {
+    "antenna": {
+     "rect": [
+      1560,
+      0,
+      146,
+      440
+     ],
+     "origin": [
+      -24.3333,
+      -141.6667
+     ],
+     "ppu": 3
+    },
+    "billboard": {
+     "rect": [
+      561,
+      0,
+      376,
+      453
+     ],
+     "origin": [
+      -62.6667,
+      -145.6667
+     ],
+     "ppu": 3
+    },
+    "bush": {
+     "rect": [
+      0,
+      1105,
+      196,
+      125
+     ],
+     "origin": [
+      -32.6667,
+      -37.6667
+     ],
+     "ppu": 3
+    },
+    "cactus": {
+     "rect": [
+      807,
+      716,
+      196,
+      323
+     ],
+     "origin": [
+      -34.6667,
+      -101.6667
+     ],
+     "ppu": 3
+    },
+    "crystal": {
+     "rect": [
+      1586,
+      716,
+      135,
+      182
+     ],
+     "origin": [
+      -16.6667,
+      -58.0
+     ],
+     "ppu": 3
+    },
+    "deadtree": {
+     "rect": [
+      1279,
+      0,
+      279,
+      445
+     ],
+     "origin": [
+      -40.6667,
+      -142.3333
+     ],
+     "ppu": 3
+    },
+    "deco_pumpkin": {
+     "rect": [
+      1873,
+      716,
+      154,
+      133
+     ],
+     "origin": [
+      -25.6667,
+      -44.3333
+     ],
+     "ppu": 3
+    },
+    "deco_rock": {
+     "rect": [
+      198,
+      1105,
+      212,
+      116
+     ],
+     "origin": [
+      -36.0,
+      -34.0
+     ],
+     "ppu": 3
+    },
+    "dish": {
+     "rect": [
+      1005,
+      716,
+      208,
+      307
+     ],
+     "origin": [
+      -34.6667,
+      -96.6667
+     ],
+     "ppu": 3
+    },
+    "flag": {
+     "rect": [
+      640,
+      716,
+      165,
+      332
+     ],
+     "origin": [
+      -4.3333,
+      -106.3333
+     ],
+     "ppu": 3
+    },
+    "lamp": {
+     "rect": [
+      1708,
+      0,
+      70,
+      396
+     ],
+     "origin": [
+      -11.6667,
+      -126.6667
+     ],
+     "ppu": 3
+    },
+    "palm": {
+     "rect": [
+      0,
+      0,
+      559,
+      714
+     ],
+     "origin": [
+      -61.3333,
+      -232.0
+     ],
+     "ppu": 3
+    },
+    "pine": {
+     "rect": [
+      939,
+      0,
+      338,
+      449
+     ],
+     "origin": [
+      -56.3333,
+      -145.0
+     ],
+     "ppu": 3
+    },
+    "shell": {
+     "rect": [
+      570,
+      1105,
+      96,
+      73
+     ],
+     "origin": [
+      -16.0,
+      -21.6667
+     ],
+     "ppu": 3
+    },
+    "skull": {
+     "rect": [
+      412,
+      1105,
+      156,
+      93
+     ],
+     "origin": [
+      -26.0,
+      -30.0
+     ],
+     "ppu": 3
+    },
+    "snowman": {
+     "rect": [
+      436,
+      716,
+      202,
+      376
+     ],
+     "origin": [
+      -33.6667,
+      -120.6667
+     ],
+     "ppu": 3
+    },
+    "tank": {
+     "rect": [
+      1215,
+      716,
+      207,
+      275
+     ],
+     "origin": [
+      -34.6667,
+      -86.6667
+     ],
+     "ppu": 3
+    },
+    "tomb": {
+     "rect": [
+      1424,
+      716,
+      160,
+      238
+     ],
+     "origin": [
+      -26.6667,
+      -72.6667
+     ],
+     "ppu": 3
+    },
+    "umbrella": {
+     "rect": [
+      0,
+      716,
+      434,
+      387
+     ],
+     "origin": [
+      -72.3333,
+      -124.0
+     ],
+     "ppu": 3
+    },
+    "vent": {
+     "rect": [
+      1723,
+      716,
+      148,
+      176
+     ],
+     "origin": [
+      -24.6667,
+      -54.0
+     ],
+     "ppu": 3
+    }
+   }
+  },
+  "rider.bones": {
+   "kind": "rider",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/riders/bones.png",
+   "sha256": "7b0745812985bea8883d2e87bf993031bf74910cc9ca8b993ee9bfbf9cb1b507",
+   "blend_script": "tools/blender/render_parts.py rider:bones",
+   "px_per_unit": 4.0,
+   "parts": {
+    "boot": {
+     "rect": [
+      588,
+      0,
+      102,
+      86
+     ],
+     "origin": [
+      -7.25,
+      -5.75
+     ]
+    },
+    "forearm": {
+     "rect": [
+      776,
+      0,
+      122,
+      53
+     ],
+     "origin": [
+      -2.5,
+      -38.75
+     ]
+    },
+    "glove": {
+     "rect": [
+      692,
+      0,
+      82,
+      58
+     ],
+     "origin": [
+      8.75,
+      -39.25
+     ]
+    },
+    "head": {
+     "rect": [
+      136,
+      0,
+      140,
+      150
+     ],
+     "origin": [
+      -13.25,
+      -83.0
+     ]
+    },
+    "shin": {
+     "rect": [
+      278,
+      0,
+      74,
+      123
+     ],
+     "origin": [
+      -5.0,
+      -20.75
+     ]
+    },
+    "thigh": {
+     "rect": [
+      436,
+      0,
+      150,
+      94
+     ],
+     "origin": [
+      -24.0,
+      -28.0
+     ]
+    },
+    "torso": {
+     "rect": [
+      0,
+      0,
+      134,
+      192
+     ],
+     "origin": [
+      -24.5,
+      -59.0
+     ]
+    },
+    "upper_arm": {
+     "rect": [
+      354,
+      0,
+      80,
+      120
+     ],
+     "origin": [
+      -9.5,
+      -55.5
+     ]
+    }
+   }
+  },
+  "rider.bruno": {
+   "kind": "rider",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/riders/bruno.png",
+   "sha256": "3ebd318241a55d2a4b77da5c81f2dbca1080d1fdf3bb2a2164e69fd1134b2ab6",
+   "blend_script": "tools/blender/render_parts.py rider:bruno",
+   "px_per_unit": 4.0,
+   "parts": {
+    "boot": {
+     "rect": [
+      601,
+      0,
+      102,
+      86
+     ],
+     "origin": [
+      -7.25,
+      -5.75
+     ]
+    },
+    "forearm": {
+     "rect": [
+      789,
+      0,
+      122,
+      53
+     ],
+     "origin": [
+      -2.5,
+      -38.75
+     ]
+    },
+    "glove": {
+     "rect": [
+      705,
+      0,
+      82,
+      58
+     ],
+     "origin": [
+      8.75,
+      -39.25
+     ]
+    },
+    "head": {
+     "rect": [
+      136,
+      0,
+      153,
+      168
+     ],
+     "origin": [
+      -13.0,
+      -83.0
+     ]
+    },
+    "shin": {
+     "rect": [
+      291,
+      0,
+      74,
+      123
+     ],
+     "origin": [
+      -5.0,
+      -20.75
+     ]
+    },
+    "thigh": {
+     "rect": [
+      449,
+      0,
+      150,
+      94
+     ],
+     "origin": [
+      -24.0,
+      -28.0
+     ]
+    },
+    "torso": {
+     "rect": [
+      0,
+      0,
+      134,
+      192
+     ],
+     "origin": [
+      -24.5,
+      -59.0
+     ]
+    },
+    "upper_arm": {
+     "rect": [
+      367,
+      0,
+      80,
+      120
+     ],
+     "origin": [
+      -9.5,
+      -55.5
+     ]
+    }
+   }
+  },
+  "rider.clucky": {
+   "kind": "rider",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/riders/clucky.png",
+   "sha256": "cde465f28e05a8ca85aa9a7afe62c7a99cca1a9eaea198eb37eda4782cbe4603",
+   "blend_script": "tools/blender/render_parts.py rider:clucky",
+   "px_per_unit": 4.0,
+   "parts": {
+    "boot": {
+     "rect": [
+      650,
+      0,
+      102,
+      86
+     ],
+     "origin": [
+      -7.25,
+      -5.75
+     ]
+    },
+    "forearm": {
+     "rect": [
+      838,
+      0,
+      122,
+      53
+     ],
+     "origin": [
+      -2.5,
+      -38.75
+     ]
+    },
+    "glove": {
+     "rect": [
+      754,
+      0,
+      82,
+      58
+     ],
+     "origin": [
+      8.75,
+      -39.25
+     ]
+    },
+    "head": {
+     "rect": [
+      136,
+      0,
+      202,
+      174
+     ],
+     "origin": [
+      -18.75,
+      -90.5
+     ]
+    },
+    "shin": {
+     "rect": [
+      340,
+      0,
+      74,
+      123
+     ],
+     "origin": [
+      -5.0,
+      -20.75
+     ]
+    },
+    "thigh": {
+     "rect": [
+      498,
+      0,
+      150,
+      94
+     ],
+     "origin": [
+      -24.0,
+      -28.0
+     ]
+    },
+    "torso": {
+     "rect": [
+      0,
+      0,
+      134,
+      192
+     ],
+     "origin": [
+      -24.5,
+      -59.0
+     ]
+    },
+    "upper_arm": {
+     "rect": [
+      416,
+      0,
+      80,
+      120
+     ],
+     "origin": [
+      -9.5,
+      -55.5
+     ]
+    }
+   }
+  },
+  "rider.jack": {
+   "kind": "rider",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/riders/jack.png",
+   "sha256": "18a89fda4ab742f566ca5636ae1d921480ac7b3502eff4c1b954192ab830a5f4",
+   "blend_script": "tools/blender/render_parts.py rider:jack",
+   "px_per_unit": 4.0,
+   "parts": {
+    "boot": {
+     "rect": [
+      594,
+      0,
+      102,
+      86
+     ],
+     "origin": [
+      -7.25,
+      -5.75
+     ]
+    },
+    "forearm": {
+     "rect": [
+      782,
+      0,
+      122,
+      53
+     ],
+     "origin": [
+      -2.5,
+      -38.75
+     ]
+    },
+    "glove": {
+     "rect": [
+      698,
+      0,
+      82,
+      58
+     ],
+     "origin": [
+      8.75,
+      -39.25
+     ]
+    },
+    "head": {
+     "rect": [
+      136,
+      0,
+      146,
+      165
+     ],
+     "origin": [
+      -14.0,
+      -90.0
+     ]
+    },
+    "shin": {
+     "rect": [
+      284,
+      0,
+      74,
+      123
+     ],
+     "origin": [
+      -5.0,
+      -20.75
+     ]
+    },
+    "thigh": {
+     "rect": [
+      442,
+      0,
+      150,
+      94
+     ],
+     "origin": [
+      -24.0,
+      -28.0
+     ]
+    },
+    "torso": {
+     "rect": [
+      0,
+      0,
+      134,
+      192
+     ],
+     "origin": [
+      -24.5,
+      -59.0
+     ]
+    },
+    "upper_arm": {
+     "rect": [
+      360,
+      0,
+      80,
+      120
+     ],
+     "origin": [
+      -9.5,
+      -55.5
+     ]
+    }
+   }
+  },
+  "rider.jolly": {
+   "kind": "rider",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/riders/jolly.png",
+   "sha256": "43e6c72bb5c66470fc6826442fa2a7cc40870f8a345fc6354d722f0375332ef0",
+   "blend_script": "tools/blender/render_parts.py rider:jolly",
+   "px_per_unit": 4.0,
+   "parts": {
+    "boot": {
+     "rect": [
+      645,
+      0,
+      102,
+      86
+     ],
+     "origin": [
+      -7.25,
+      -5.75
+     ]
+    },
+    "forearm": {
+     "rect": [
+      833,
+      0,
+      122,
+      53
+     ],
+     "origin": [
+      -2.5,
+      -38.75
+     ]
+    },
+    "glove": {
+     "rect": [
+      749,
+      0,
+      82,
+      58
+     ],
+     "origin": [
+      8.75,
+      -39.25
+     ]
+    },
+    "head": {
+     "rect": [
+      0,
+      0,
+      197,
+      210
+     ],
+     "origin": [
+      -23.75,
+      -93.5
+     ]
+    },
+    "shin": {
+     "rect": [
+      335,
+      0,
+      74,
+      123
+     ],
+     "origin": [
+      -5.0,
+      -20.75
+     ]
+    },
+    "thigh": {
+     "rect": [
+      493,
+      0,
+      150,
+      94
+     ],
+     "origin": [
+      -24.0,
+      -28.0
+     ]
+    },
+    "torso": {
+     "rect": [
+      199,
+      0,
+      134,
+      192
+     ],
+     "origin": [
+      -24.5,
+      -59.0
+     ]
+    },
+    "upper_arm": {
+     "rect": [
+      411,
+      0,
+      80,
+      120
+     ],
+     "origin": [
+      -9.5,
+      -55.5
+     ]
+    }
+   }
+  },
+  "rider.kage": {
+   "kind": "rider",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/riders/kage.png",
+   "sha256": "57784eb12d151fce6e7d0bb65122fcb691e205707f8ac4d1338c36e43b6f7ba8",
+   "blend_script": "tools/blender/render_parts.py rider:kage",
+   "px_per_unit": 4.0,
+   "parts": {
+    "boot": {
+     "rect": [
+      600,
+      0,
+      102,
+      86
+     ],
+     "origin": [
+      -7.25,
+      -5.75
+     ]
+    },
+    "forearm": {
+     "rect": [
+      788,
+      0,
+      122,
+      53
+     ],
+     "origin": [
+      -2.5,
+      -38.75
+     ]
+    },
+    "glove": {
+     "rect": [
+      704,
+      0,
+      82,
+      58
+     ],
+     "origin": [
+      8.75,
+      -39.25
+     ]
+    },
+    "head": {
+     "rect": [
+      136,
+      0,
+      152,
+      137
+     ],
+     "origin": [
+      -16.0,
+      -82.75
+     ]
+    },
+    "shin": {
+     "rect": [
+      290,
+      0,
+      74,
+      123
+     ],
+     "origin": [
+      -5.0,
+      -20.75
+     ]
+    },
+    "thigh": {
+     "rect": [
+      448,
+      0,
+      150,
+      94
+     ],
+     "origin": [
+      -24.0,
+      -28.0
+     ]
+    },
+    "torso": {
+     "rect": [
+      0,
+      0,
+      134,
+      192
+     ],
+     "origin": [
+      -24.5,
+      -59.0
+     ]
+    },
+    "upper_arm": {
+     "rect": [
+      366,
+      0,
+      80,
+      120
+     ],
+     "origin": [
+      -9.5,
+      -55.5
+     ]
+    }
+   }
+  },
+  "rider.kiko": {
+   "kind": "rider",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/riders/kiko.png",
+   "sha256": "82132447df7b8b768de6fd4c8258cac4bb59ef540492216660bfba4417b08469",
+   "blend_script": "tools/blender/render_parts.py rider:kiko",
+   "px_per_unit": 4.0,
+   "parts": {
+    "boot": {
+     "rect": [
+      602,
+      0,
+      102,
+      86
+     ],
+     "origin": [
+      -7.25,
+      -5.75
+     ]
+    },
+    "forearm": {
+     "rect": [
+      790,
+      0,
+      122,
+      53
+     ],
+     "origin": [
+      -2.5,
+      -38.75
+     ]
+    },
+    "glove": {
+     "rect": [
+      706,
+      0,
+      82,
+      58
+     ],
+     "origin": [
+      8.75,
+      -39.25
+     ]
+    },
+    "head": {
+     "rect": [
+      136,
+      0,
+      154,
+      166
+     ],
+     "origin": [
+      -13.0,
+      -89.75
+     ]
+    },
+    "shin": {
+     "rect": [
+      292,
+      0,
+      74,
+      123
+     ],
+     "origin": [
+      -5.0,
+      -20.75
+     ]
+    },
+    "thigh": {
+     "rect": [
+      450,
+      0,
+      150,
+      94
+     ],
+     "origin": [
+      -24.0,
+      -28.0
+     ]
+    },
+    "torso": {
+     "rect": [
+      0,
+      0,
+      134,
+      192
+     ],
+     "origin": [
+      -24.5,
+      -59.0
+     ]
+    },
+    "upper_arm": {
+     "rect": [
+      368,
+      0,
+      80,
+      120
+     ],
+     "origin": [
+      -9.5,
+      -55.5
+     ]
+    }
+   }
+  },
+  "rider.lance": {
+   "kind": "rider",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/riders/lance.png",
+   "sha256": "4fac3f6558f8d90df4e9d9441007c8204718ebb1f34371b9ab34042170b44eeb",
+   "blend_script": "tools/blender/render_parts.py rider:lance",
+   "px_per_unit": 4.0,
+   "parts": {
+    "boot": {
+     "rect": [
+      677,
+      0,
+      102,
+      86
+     ],
+     "origin": [
+      -7.25,
+      -5.75
+     ]
+    },
+    "forearm": {
+     "rect": [
+      865,
+      0,
+      122,
+      53
+     ],
+     "origin": [
+      -2.5,
+      -38.75
+     ]
+    },
+    "glove": {
+     "rect": [
+      781,
+      0,
+      82,
+      58
+     ],
+     "origin": [
+      8.75,
+      -39.25
+     ]
+    },
+    "head": {
+     "rect": [
+      136,
+      0,
+      229,
+      190
+     ],
+     "origin": [
+      -30.5,
+      -95.25
+     ]
+    },
+    "shin": {
+     "rect": [
+      367,
+      0,
+      74,
+      123
+     ],
+     "origin": [
+      -5.0,
+      -20.75
+     ]
+    },
+    "thigh": {
+     "rect": [
+      525,
+      0,
+      150,
+      94
+     ],
+     "origin": [
+      -24.0,
+      -28.0
+     ]
+    },
+    "torso": {
+     "rect": [
+      0,
+      0,
+      134,
+      192
+     ],
+     "origin": [
+      -24.5,
+      -59.0
+     ]
+    },
+    "upper_arm": {
+     "rect": [
+      443,
+      0,
+      80,
+      120
+     ],
+     "origin": [
+      -9.5,
+      -55.5
+     ]
+    }
+   }
+  },
+  "rider.luna": {
+   "kind": "rider",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/riders/luna.png",
+   "sha256": "079d48860f765c069be7c05c6d729d59d010085a84ceb9fc4467359632bef759",
+   "blend_script": "tools/blender/render_parts.py rider:luna",
+   "px_per_unit": 4.0,
+   "parts": {
+    "boot": {
+     "rect": [
+      655,
+      0,
+      102,
+      86
+     ],
+     "origin": [
+      -7.25,
+      -5.75
+     ]
+    },
+    "forearm": {
+     "rect": [
+      843,
+      0,
+      122,
+      53
+     ],
+     "origin": [
+      -2.5,
+      -38.75
+     ]
+    },
+    "glove": {
+     "rect": [
+      759,
+      0,
+      82,
+      58
+     ],
+     "origin": [
+      8.75,
+      -39.25
+     ]
+    },
+    "head": {
+     "rect": [
+      136,
+      0,
+      207,
+      172
+     ],
+     "origin": [
+      -29.5,
+      -83.0
+     ]
+    },
+    "shin": {
+     "rect": [
+      345,
+      0,
+      74,
+      123
+     ],
+     "origin": [
+      -5.0,
+      -20.75
+     ]
+    },
+    "thigh": {
+     "rect": [
+      503,
+      0,
+      150,
+      94
+     ],
+     "origin": [
+      -24.0,
+      -28.0
+     ]
+    },
+    "torso": {
+     "rect": [
+      0,
+      0,
+      134,
+      192
+     ],
+     "origin": [
+      -24.5,
+      -59.0
+     ]
+    },
+    "upper_arm": {
+     "rect": [
+      421,
+      0,
+      80,
+      120
+     ],
+     "origin": [
+      -9.5,
+      -55.5
+     ]
+    }
+   }
+  },
+  "rider.max": {
+   "kind": "rider",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/riders/max.png",
+   "sha256": "e3a9f77268410acdcffe7a7bf96226571bcd43c03ecfe434f3282e62cb3bed7e",
+   "blend_script": "tools/blender/render_parts.py rider:max",
+   "px_per_unit": 4.0,
+   "parts": {
+    "boot": {
+     "rect": [
+      626,
+      0,
+      102,
+      86
+     ],
+     "origin": [
+      -7.25,
+      -5.75
+     ]
+    },
+    "forearm": {
+     "rect": [
+      814,
+      0,
+      122,
+      53
+     ],
+     "origin": [
+      -2.5,
+      -38.75
+     ]
+    },
+    "glove": {
+     "rect": [
+      730,
+      0,
+      82,
+      58
+     ],
+     "origin": [
+      8.75,
+      -39.25
+     ]
+    },
+    "head": {
+     "rect": [
+      136,
+      0,
+      178,
+      146
+     ],
+     "origin": [
+      -13.0,
+      -84.75
+     ]
+    },
+    "shin": {
+     "rect": [
+      316,
+      0,
+      74,
+      123
+     ],
+     "origin": [
+      -5.0,
+      -20.75
+     ]
+    },
+    "thigh": {
+     "rect": [
+      474,
+      0,
+      150,
+      94
+     ],
+     "origin": [
+      -24.0,
+      -28.0
+     ]
+    },
+    "torso": {
+     "rect": [
+      0,
+      0,
+      134,
+      192
+     ],
+     "origin": [
+      -24.5,
+      -59.0
+     ]
+    },
+    "upper_arm": {
+     "rect": [
+      392,
+      0,
+      80,
+      120
+     ],
+     "origin": [
+      -9.5,
+      -55.5
+     ]
+    }
+   }
+  },
+  "rider.nova": {
+   "kind": "rider",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/riders/nova.png",
+   "sha256": "98af58197710b9998d66695b595bb320158adcd6285a27ddb0822d76f3b2f170",
+   "blend_script": "tools/blender/render_parts.py rider:nova",
+   "px_per_unit": 4.0,
+   "parts": {
+    "boot": {
+     "rect": [
+      627,
+      0,
+      102,
+      86
+     ],
+     "origin": [
+      -7.25,
+      -5.75
+     ]
+    },
+    "forearm": {
+     "rect": [
+      815,
+      0,
+      122,
+      53
+     ],
+     "origin": [
+      -2.5,
+      -38.75
+     ]
+    },
+    "glove": {
+     "rect": [
+      731,
+      0,
+      82,
+      58
+     ],
+     "origin": [
+      8.75,
+      -39.25
+     ]
+    },
+    "head": {
+     "rect": [
+      136,
+      0,
+      179,
+      158
+     ],
+     "origin": [
+      -21.5,
+      -88.25
+     ]
+    },
+    "shin": {
+     "rect": [
+      317,
+      0,
+      74,
+      123
+     ],
+     "origin": [
+      -5.0,
+      -20.75
+     ]
+    },
+    "thigh": {
+     "rect": [
+      475,
+      0,
+      150,
+      94
+     ],
+     "origin": [
+      -24.0,
+      -28.0
+     ]
+    },
+    "torso": {
+     "rect": [
+      0,
+      0,
+      134,
+      192
+     ],
+     "origin": [
+      -24.5,
+      -59.0
+     ]
+    },
+    "upper_arm": {
+     "rect": [
+      393,
+      0,
+      80,
+      120
+     ],
+     "origin": [
+      -9.5,
+      -55.5
+     ]
+    }
+   }
+  },
+  "rider.pip": {
+   "kind": "rider",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/riders/pip.png",
+   "sha256": "932ebf6187d1c15a248b7ce3d5760d833182008f186c706e40241542b278b303",
+   "blend_script": "tools/blender/render_parts.py rider:pip",
+   "px_per_unit": 4.0,
+   "parts": {
+    "boot": {
+     "rect": [
+      589,
+      0,
+      102,
+      86
+     ],
+     "origin": [
+      -7.25,
+      -5.75
+     ]
+    },
+    "forearm": {
+     "rect": [
+      777,
+      0,
+      122,
+      53
+     ],
+     "origin": [
+      -2.5,
+      -38.75
+     ]
+    },
+    "glove": {
+     "rect": [
+      693,
+      0,
+      82,
+      58
+     ],
+     "origin": [
+      8.75,
+      -39.25
+     ]
+    },
+    "head": {
+     "rect": [
+      136,
+      0,
+      141,
+      157
+     ],
+     "origin": [
+      -13.0,
+      -88.0
+     ]
+    },
+    "shin": {
+     "rect": [
+      279,
+      0,
+      74,
+      123
+     ],
+     "origin": [
+      -5.0,
+      -20.75
+     ]
+    },
+    "thigh": {
+     "rect": [
+      437,
+      0,
+      150,
+      94
+     ],
+     "origin": [
+      -24.0,
+      -28.0
+     ]
+    },
+    "torso": {
+     "rect": [
+      0,
+      0,
+      134,
+      192
+     ],
+     "origin": [
+      -24.5,
+      -59.0
+     ]
+    },
+    "upper_arm": {
+     "rect": [
+      355,
+      0,
+      80,
+      120
+     ],
+     "origin": [
+      -9.5,
+      -55.5
+     ]
+    }
+   }
+  },
+  "rider.robo": {
+   "kind": "rider",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/riders/robo.png",
+   "sha256": "a240dbf8d819ae59169b1beedb11366288d4f578d881b7f8dd44c7cba2f39e22",
+   "blend_script": "tools/blender/render_parts.py rider:robo",
+   "px_per_unit": 4.0,
+   "parts": {
+    "boot": {
+     "rect": [
+      583,
+      0,
+      102,
+      86
+     ],
+     "origin": [
+      -7.25,
+      -5.75
+     ]
+    },
+    "forearm": {
+     "rect": [
+      771,
+      0,
+      122,
+      53
+     ],
+     "origin": [
+      -2.5,
+      -38.75
+     ]
+    },
+    "glove": {
+     "rect": [
+      687,
+      0,
+      82,
+      58
+     ],
+     "origin": [
+      8.75,
+      -39.25
+     ]
+    },
+    "head": {
+     "rect": [
+      136,
+      0,
+      135,
+      165
+     ],
+     "origin": [
+      -12.5,
+      -88.5
+     ]
+    },
+    "shin": {
+     "rect": [
+      273,
+      0,
+      74,
+      123
+     ],
+     "origin": [
+      -5.0,
+      -20.75
+     ]
+    },
+    "thigh": {
+     "rect": [
+      431,
+      0,
+      150,
+      94
+     ],
+     "origin": [
+      -24.0,
+      -28.0
+     ]
+    },
+    "torso": {
+     "rect": [
+      0,
+      0,
+      134,
+      192
+     ],
+     "origin": [
+      -24.5,
+      -59.0
+     ]
+    },
+    "upper_arm": {
+     "rect": [
+      349,
+      0,
+      80,
+      120
+     ],
+     "origin": [
+      -9.5,
+      -55.5
+     ]
+    }
+   }
+  },
+  "rider.rocco": {
+   "kind": "rider",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/riders/rocco.png",
+   "sha256": "ac5bf3df62eedd77d450f94f57282f1f28d6ec11ab8b8eb65c9725cd2ccdcc56",
+   "blend_script": "tools/blender/render_parts.py rider:rocco",
+   "px_per_unit": 4.0,
+   "parts": {
+    "boot": {
+     "rect": [
+      642,
+      0,
+      102,
+      86
+     ],
+     "origin": [
+      -7.25,
+      -5.75
+     ]
+    },
+    "forearm": {
+     "rect": [
+      830,
+      0,
+      122,
+      53
+     ],
+     "origin": [
+      -2.5,
+      -38.75
+     ]
+    },
+    "glove": {
+     "rect": [
+      746,
+      0,
+      82,
+      58
+     ],
+     "origin": [
+      8.75,
+      -39.25
+     ]
+    },
+    "head": {
+     "rect": [
+      136,
+      0,
+      194,
+      160
+     ],
+     "origin": [
+      -16.0,
+      -88.25
+     ]
+    },
+    "shin": {
+     "rect": [
+      332,
+      0,
+      74,
+      123
+     ],
+     "origin": [
+      -5.0,
+      -20.75
+     ]
+    },
+    "thigh": {
+     "rect": [
+      490,
+      0,
+      150,
+      94
+     ],
+     "origin": [
+      -24.0,
+      -28.0
+     ]
+    },
+    "torso": {
+     "rect": [
+      0,
+      0,
+      134,
+      192
+     ],
+     "origin": [
+      -24.5,
+      -59.0
+     ]
+    },
+    "upper_arm": {
+     "rect": [
+      408,
+      0,
+      80,
+      120
+     ],
+     "origin": [
+      -9.5,
+      -55.5
+     ]
+    }
+   }
+  },
+  "rider.zed": {
+   "kind": "rider",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/riders/zed.png",
+   "sha256": "c96720c3b200525de5d8e70da021aaf5996011e84a97a4978b960a46d64de465",
+   "blend_script": "tools/blender/render_parts.py rider:zed",
+   "px_per_unit": 4.0,
+   "parts": {
+    "boot": {
+     "rect": [
+      607,
+      0,
+      102,
+      86
+     ],
+     "origin": [
+      -7.25,
+      -5.75
+     ]
+    },
+    "forearm": {
+     "rect": [
+      795,
+      0,
+      122,
+      53
+     ],
+     "origin": [
+      -2.5,
+      -38.75
+     ]
+    },
+    "glove": {
+     "rect": [
+      711,
+      0,
+      82,
+      58
+     ],
+     "origin": [
+      8.75,
+      -39.25
+     ]
+    },
+    "head": {
+     "rect": [
+      136,
+      0,
+      159,
+      184
+     ],
+     "origin": [
+      -15.0,
+      -92.5
+     ]
+    },
+    "shin": {
+     "rect": [
+      297,
+      0,
+      74,
+      123
+     ],
+     "origin": [
+      -5.0,
+      -20.75
+     ]
+    },
+    "thigh": {
+     "rect": [
+      455,
+      0,
+      150,
+      94
+     ],
+     "origin": [
+      -24.0,
+      -28.0
+     ]
+    },
+    "torso": {
+     "rect": [
+      0,
+      0,
+      134,
+      192
+     ],
+     "origin": [
+      -24.5,
+      -59.0
+     ]
+    },
+    "upper_arm": {
+     "rect": [
+      373,
+      0,
+      80,
+      120
+     ],
+     "origin": [
+      -9.5,
+      -55.5
+     ]
+    }
+   }
+  },
+  "rider.zorp": {
+   "kind": "rider",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/riders/zorp.png",
+   "sha256": "76b1f972279647336ad416d28117ed6d880238f2a7798d1aad2d71c31cc3e9a0",
+   "blend_script": "tools/blender/render_parts.py rider:zorp",
+   "px_per_unit": 4.0,
+   "parts": {
+    "boot": {
+     "rect": [
+      591,
+      0,
+      102,
+      86
+     ],
+     "origin": [
+      -7.25,
+      -5.75
+     ]
+    },
+    "forearm": {
+     "rect": [
+      779,
+      0,
+      122,
+      53
+     ],
+     "origin": [
+      -2.5,
+      -38.75
+     ]
+    },
+    "glove": {
+     "rect": [
+      695,
+      0,
+      82,
+      58
+     ],
+     "origin": [
+      8.75,
+      -39.25
+     ]
+    },
+    "head": {
+     "rect": [
+      0,
+      0,
+      143,
+      198
+     ],
+     "origin": [
+      -13.75,
+      -96.75
+     ]
+    },
+    "shin": {
+     "rect": [
+      281,
+      0,
+      74,
+      123
+     ],
+     "origin": [
+      -5.0,
+      -20.75
+     ]
+    },
+    "thigh": {
+     "rect": [
+      439,
+      0,
+      150,
+      94
+     ],
+     "origin": [
+      -24.0,
+      -28.0
+     ]
+    },
+    "torso": {
+     "rect": [
+      145,
+      0,
+      134,
+      192
+     ],
+     "origin": [
+      -24.5,
+      -59.0
+     ]
+    },
+    "upper_arm": {
+     "rect": [
+      357,
+      0,
+      80,
+      120
+     ],
+     "origin": [
+      -9.5,
+      -55.5
+     ]
+    }
+   }
+  },
+  "wheel.bolt": {
+   "kind": "wheel",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/wheels/bolt.png",
+   "sha256": "715d113c69d214d74e81ea493954712a254735c488b2c7e0b8759b39cd2e8e8a",
+   "blend_script": "tools/blender/render_parts.py wheel:bolt",
+   "px_per_unit": 4.0,
+   "parts": {
+    "wheel": {
+     "rect": [
+      0,
+      0,
+      212,
+      212
+     ],
+     "origin": [
+      -26.5,
+      -26.5
+     ]
+    },
+    "wheel_blur": {
+     "rect": [
+      214,
+      0,
+      212,
+      212
+     ],
+     "origin": [
+      -26.5,
+      -26.5
+     ]
+    }
+   }
+  },
+  "wheel.comet": {
+   "kind": "wheel",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/wheels/comet.png",
+   "sha256": "c12abc16dd902009d5edcbe7d1f14db88cbeb3214994bf08804464883330299d",
+   "blend_script": "tools/blender/render_parts.py wheel:comet",
+   "px_per_unit": 4.0,
+   "parts": {
+    "wheel": {
+     "rect": [
+      0,
+      0,
+      212,
+      212
+     ],
+     "origin": [
+      -26.5,
+      -26.5
+     ]
+    },
+    "wheel_blur": {
+     "rect": [
+      214,
+      0,
+      212,
+      212
+     ],
+     "origin": [
+      -26.5,
+      -26.5
+     ]
+    }
+   }
+  },
+  "wheel.dusty": {
+   "kind": "wheel",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/wheels/dusty.png",
+   "sha256": "d9a735dc72835f56dc66fef02c2a2eb7931de8832130d4bcd9a4da695a796f1d",
+   "blend_script": "tools/blender/render_parts.py wheel:dusty",
+   "px_per_unit": 4.0,
+   "parts": {
+    "wheel": {
+     "rect": [
+      0,
+      0,
+      212,
+      212
+     ],
+     "origin": [
+      -26.5,
+      -26.5
+     ]
+    },
+    "wheel_blur": {
+     "rect": [
+      214,
+      0,
+      212,
+      212
+     ],
+     "origin": [
+      -26.5,
+      -26.5
+     ]
+    }
+   }
+  },
+  "wheel.frosty": {
+   "kind": "wheel",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/wheels/frosty.png",
+   "sha256": "a91fff6777539b33cb103b47b72a6945e776f08d662b9708d7533b093eb7c6d5",
+   "blend_script": "tools/blender/render_parts.py wheel:frosty",
+   "px_per_unit": 4.0,
+   "parts": {
+    "wheel": {
+     "rect": [
+      0,
+      0,
+      212,
+      212
+     ],
+     "origin": [
+      -26.5,
+      -26.5
+     ]
+    },
+    "wheel_blur": {
+     "rect": [
+      214,
+      0,
+      212,
+      212
+     ],
+     "origin": [
+      -26.5,
+      -26.5
+     ]
+    }
+   }
+  },
+  "wheel.lunar": {
+   "kind": "wheel",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/wheels/lunar.png",
+   "sha256": "10d1753d0f96d217dbe25d823d0a12ceffa6a1fd6a31877c7f830b41bac8fb54",
+   "blend_script": "tools/blender/render_parts.py wheel:lunar",
+   "px_per_unit": 4.0,
+   "parts": {
+    "wheel": {
+     "rect": [
+      0,
+      0,
+      212,
+      212
+     ],
+     "origin": [
+      -26.5,
+      -26.5
+     ]
+    },
+    "wheel_blur": {
+     "rect": [
+      214,
+      0,
+      212,
+      212
+     ],
+     "origin": [
+      -26.5,
+      -26.5
+     ]
+    }
+   }
+  },
+  "wheel.pizza": {
+   "kind": "wheel",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/wheels/pizza.png",
+   "sha256": "61aa8be2a72da6d6189a5b92bcaabf5499714951e475b6f1ee9bd956c5b189b2",
+   "blend_script": "tools/blender/render_parts.py wheel:pizza",
+   "px_per_unit": 4.0,
+   "parts": {
+    "wheel": {
+     "rect": [
+      0,
+      0,
+      212,
+      212
+     ],
+     "origin": [
+      -26.5,
+      -26.5
+     ]
+    },
+    "wheel_blur": {
+     "rect": [
+      214,
+      0,
+      212,
+      212
+     ],
+     "origin": [
+      -26.5,
+      -26.5
+     ]
+    }
+   }
+  },
+  "wheel.thunder": {
+   "kind": "wheel",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/wheels/thunder.png",
+   "sha256": "758c7d9ae8c01537687f511c803ae18089f4aef1ed72446a963259182346b42e",
+   "blend_script": "tools/blender/render_parts.py wheel:thunder",
+   "px_per_unit": 4.0,
+   "parts": {
+    "wheel": {
+     "rect": [
+      0,
+      0,
+      212,
+      212
+     ],
+     "origin": [
+      -26.5,
+      -26.5
+     ]
+    },
+    "wheel_blur": {
+     "rect": [
+      214,
+      0,
+      212,
+      212
+     ],
+     "origin": [
+      -26.5,
+      -26.5
+     ]
+    }
+   }
+  },
+  "wheel.zippy": {
+   "kind": "wheel",
+   "source": "throttle-trails",
+   "atlas": "res://assets/art/wheels/zippy.png",
+   "sha256": "9e009b2c59487ed656155e55bad98b85952259be004b9e5a5a45fe11985502c9",
+   "blend_script": "tools/blender/render_parts.py wheel:zippy",
+   "px_per_unit": 4.0,
+   "parts": {
+    "wheel": {
+     "rect": [
+      0,
+      0,
+      212,
+      212
+     ],
+     "origin": [
+      -26.5,
+      -26.5
+     ]
+    },
+    "wheel_blur": {
+     "rect": [
+      214,
+      0,
+      212,
+      212
+     ],
+     "origin": [
+      -26.5,
+      -26.5
+     ]
+    }
+   }
+  }
+ }
+}

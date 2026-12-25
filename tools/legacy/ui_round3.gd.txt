@@ -1,0 +1,279 @@
+extends RefCounted
+class_name UI
+## Shared look: Fredoka font, chunky rounded buttons, panels, labels.
+
+const OUT := Color(0.09, 0.09, 0.13)
+const ORANGE := Color("ff7a1a")
+const YELLOW := Color("ffd23f")
+const GREEN := Color("39c36b")
+const BLUE := Color("2f8fff")
+const RED := Color("ff4d6d")
+const PURPLE := Color("8a5cff")
+const DARK := Color("1d1f2b")
+const PANEL := Color("272a3a")
+
+static var _font: Font
+static var _body: Font
+
+static func font() -> Font:
+	if _font == null:
+		var f := FontVariation.new()
+		f.base_font = load("res://assets/fonts/Fredoka.ttf")
+		f.variation_opentype = {TextServerManager.get_primary_interface().name_to_tag("wght"): 600}
+		_font = f
+	return _font
+
+static func body_font() -> Font:
+	if _body == null:
+		var f := FontVariation.new()
+		f.base_font = load("res://assets/fonts/Nunito.ttf")
+		f.variation_opentype = {TextServerManager.get_primary_interface().name_to_tag("wght"): 800}
+		_body = f
+	return _body
+
+static func ls(size: int, col := Color.WHITE, outline := 0, out_col := OUT, body := false) -> LabelSettings:
+	var s := LabelSettings.new()
+	s.font = body_font() if body else font()
+	s.font_size = size
+	s.font_color = col
+	if outline > 0:
+		s.outline_size = outline
+		s.outline_color = out_col
+	return s
+
+static func label(text: String, size := 28, col := Color.WHITE, outline := 0, align := HORIZONTAL_ALIGNMENT_CENTER) -> Label:
+	var l := Label.new()
+	l.text = text
+	l.label_settings = ls(size, col, outline)
+	l.horizontal_alignment = align
+	l.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	l.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	return l
+
+static func box(col: Color, radius := 22, border := 0, border_col := OUT, shadow := 6) -> StyleBoxFlat:
+	var s := StyleBoxFlat.new()
+	s.bg_color = col
+	s.set_corner_radius_all(radius)
+	if border > 0:
+		s.set_border_width_all(border)
+		s.border_color = border_col
+	if shadow > 0:
+		s.shadow_color = Color(0, 0, 0, 0.28)
+		s.shadow_size = 0
+		s.shadow_offset = Vector2(0, shadow)
+		s.expand_margin_bottom = 0
+	s.anti_aliasing = true
+	return s
+
+static func panel(col := PANEL, radius := 28) -> PanelContainer:
+	var p := PanelContainer.new()
+	var sb := box(col, radius, 4, OUT, 10)
+	sb.content_margin_left = 24
+	sb.content_margin_right = 24
+	sb.content_margin_top = 20
+	sb.content_margin_bottom = 20
+	p.add_theme_stylebox_override("panel", sb)
+	return p
+
+## Chunky 3D-ish button: coloured face with a darker "lip" under it.
+static func button(text: String, col := ORANGE, size := Vector2(240, 84), font_size := 34) -> Button:
+	var b := Button.new()
+	b.text = text
+	b.custom_minimum_size = size
+	b.focus_mode = Control.FOCUS_NONE
+	var normal := box(col, 24, 4, OUT, 0)
+	normal.border_width_bottom = 12
+	normal.border_color = OUT
+	normal.content_margin_bottom = 8
+	var lip := StyleBoxFlat.new()
+	var hover := normal.duplicate()
+	hover.bg_color = col.lightened(0.1)
+	var pressed := normal.duplicate()
+	pressed.bg_color = col.darkened(0.08)
+	pressed.border_width_bottom = 5
+	pressed.content_margin_top = 7
+	pressed.content_margin_bottom = 2
+	var disabled := normal.duplicate()
+	disabled.bg_color = Color("6b6f80")
+	b.add_theme_stylebox_override("normal", normal)
+	b.add_theme_stylebox_override("hover", hover)
+	b.add_theme_stylebox_override("pressed", pressed)
+	b.add_theme_stylebox_override("hover_pressed", pressed)
+	b.add_theme_stylebox_override("disabled", disabled)
+	b.add_theme_stylebox_override("focus", StyleBoxEmpty.new())
+	b.add_theme_font_override("font", font())
+	b.add_theme_font_size_override("font_size", font_size)
+	for k in ["font_color", "font_hover_color", "font_pressed_color", "font_hover_pressed_color"]:
+		b.add_theme_color_override(k, Color.WHITE)
+	b.add_theme_color_override("font_disabled_color", Color(1, 1, 1, 0.6))
+	b.add_theme_constant_override("outline_size", 8)
+	b.add_theme_color_override("font_outline_color", OUT)
+	var _l := lip
+	b.button_down.connect(func(): Sfx.play("tap", -4.0))
+	return b
+
+static func icon_button(icon: String, col := BLUE, s := 86.0) -> Button:
+	var b := button("", col, Vector2(s, s), 30)
+	var ic := Icon.new()
+	ic.kind = icon
+	ic.set_anchors_preset(Control.PRESET_FULL_RECT)
+	ic.offset_bottom = -6
+	ic.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	b.add_child(ic)
+	return b
+
+static func coin_icon(size := 34.0) -> Control:
+	var c := Icon.new()
+	c.kind = "coin"
+	c.custom_minimum_size = Vector2(size, size)
+	return c
+
+static func star_icon(size := 34.0, filled := true) -> Control:
+	var c := Icon.new()
+	c.kind = "star" if filled else "star_empty"
+	c.custom_minimum_size = Vector2(size, size)
+	return c
+
+## Centre a popup panel in its parent now and whenever either changes size
+## (rotation, split screen, browser resize, or the panel growing).
+static func keep_centered(p: Control, parent: Control) -> void:
+	var fit := func():
+		if is_instance_valid(p) and is_instance_valid(parent):
+			p.position = (parent.size - p.size) * 0.5
+	fit.call()
+	parent.resized.connect(fit)
+	p.resized.connect(fit)
+
+static func pop_in(n: Control, delay := 0.0) -> void:
+	n.pivot_offset = n.size * 0.5
+	n.scale = Vector2(0.6, 0.6)
+	n.modulate.a = 0.0
+	var t := n.create_tween()
+	t.tween_interval(delay)
+	t.tween_property(n, "scale", Vector2.ONE, 0.35).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+	t.parallel().tween_property(n, "modulate:a", 1.0, 0.2)
+
+static func fmt_time(t: float) -> String:
+	t = maxf(t, 0.0)
+	var m := int(t / 60.0)
+	var s := t - m * 60.0
+	return "%d:%05.2f" % [m, s]
+
+
+## Vector icons so we never depend on emoji/fonts for symbols.
+class Icon extends Control:
+	var kind := "play"
+	var col := Color.WHITE
+	func _ready() -> void:
+		mouse_filter = Control.MOUSE_FILTER_IGNORE
+		resized.connect(queue_redraw)
+	func _draw() -> void:
+		var c := size * 0.5
+		var r := minf(size.x, size.y) * 0.5
+		var o := UI.OUT
+		match kind:
+			"play":
+				_tri(PackedVector2Array([c + Vector2(-r * 0.35, -r * 0.45), c + Vector2(r * 0.5, 0), c + Vector2(-r * 0.35, r * 0.45)]))
+			"pause":
+				_rect(Rect2(c + Vector2(-r * 0.38, -r * 0.42), Vector2(r * 0.26, r * 0.84)))
+				_rect(Rect2(c + Vector2(r * 0.12, -r * 0.42), Vector2(r * 0.26, r * 0.84)))
+			"restart":
+				draw_arc(c, r * 0.38, -PI * 0.3, PI * 1.4, 20, o, r * 0.22, true)
+				draw_arc(c, r * 0.38, -PI * 0.3, PI * 1.4, 20, col, r * 0.13, true)
+				var tip := c + Vector2(cos(-PI * 0.3), sin(-PI * 0.3)) * r * 0.38
+				_tri(PackedVector2Array([tip + Vector2(-r * 0.2, -r * 0.05), tip + Vector2(r * 0.18, -r * 0.2), tip + Vector2(r * 0.14, r * 0.2)]))
+			"home":
+				_tri(PackedVector2Array([c + Vector2(-r * 0.5, -r * 0.02), c + Vector2(0, -r * 0.5), c + Vector2(r * 0.5, -r * 0.02)]))
+				_rect(Rect2(c + Vector2(-r * 0.34, -r * 0.05), Vector2(r * 0.68, r * 0.5)))
+			"back":
+				_tri(PackedVector2Array([c + Vector2(r * 0.35, -r * 0.45), c + Vector2(-r * 0.45, 0), c + Vector2(r * 0.35, r * 0.45)]))
+			"next":
+				_tri(PackedVector2Array([c + Vector2(-r * 0.35, -r * 0.45), c + Vector2(r * 0.45, 0), c + Vector2(-r * 0.35, r * 0.45)]))
+			"grid":
+				for gy in 2:
+					for gx in 2:
+						_rect(Rect2(c + Vector2(-r * 0.4 + gx * r * 0.46, -r * 0.4 + gy * r * 0.46), Vector2(r * 0.34, r * 0.34)))
+			"flag":
+				_rect(Rect2(c + Vector2(-r * 0.36, -r * 0.5), Vector2(r * 0.12, r * 1.0)))
+				_tri(PackedVector2Array([c + Vector2(-r * 0.24, -r * 0.5), c + Vector2(r * 0.46, -r * 0.27), c + Vector2(-r * 0.24, -r * 0.04)]))
+			"gear":
+				draw_circle(c, r * 0.5, o)
+				for i in 8:
+					var a := TAU * i / 8.0
+					draw_line(c, c + Vector2(cos(a), sin(a)) * r * 0.62, o, r * 0.24)
+					draw_line(c, c + Vector2(cos(a), sin(a)) * r * 0.58, col, r * 0.15)
+				draw_circle(c, r * 0.42, col)
+				draw_circle(c, r * 0.18, o)
+			"coin":
+				draw_circle(c, r, o)
+				draw_circle(c, r * 0.86, Color("ffc107"))
+				draw_circle(c, r * 0.58, Color("ffdf5e"))
+				draw_rect(Rect2(c + Vector2(-r * 0.12, -r * 0.35), Vector2(r * 0.24, r * 0.7)), Color("e0a000"))
+			"star", "star_empty":
+				var pts := PackedVector2Array()
+				for i in 10:
+					var a := -PI / 2 + i * PI / 5
+					var q := r if i % 2 == 0 else r * 0.46
+					pts.append(c + Vector2(cos(a), sin(a)) * q)
+				var outline := pts.duplicate()
+				outline.append(pts[0])
+				draw_colored_polygon(pts, UI.YELLOW if kind == "star" else Color(0, 0, 0, 0.35))
+				draw_polyline(outline, o, maxf(2.0, r * 0.12), true)
+			"lock":
+				draw_arc(c + Vector2(0, -r * 0.15), r * 0.32, PI, TAU, 12, o, r * 0.2, true)
+				draw_arc(c + Vector2(0, -r * 0.15), r * 0.32, PI, TAU, 12, col, r * 0.1, true)
+				_rect(Rect2(c + Vector2(-r * 0.45, -r * 0.12), Vector2(r * 0.9, r * 0.66)))
+			"gas":
+				_tri(PackedVector2Array([c + Vector2(-r * 0.3, -r * 0.42), c + Vector2(r * 0.42, 0), c + Vector2(-r * 0.3, r * 0.42)]))
+			"brake":
+				_tri(PackedVector2Array([c + Vector2(r * 0.3, -r * 0.42), c + Vector2(-r * 0.42, 0), c + Vector2(r * 0.3, r * 0.42)]))
+			"lean_back", "lean_fwd":
+				var back := kind == "lean_back"
+				var a0 := PI * 0.25 if back else PI * 1.25
+				var a1 := PI * 1.75 if back else PI * 2.75
+				draw_arc(c, r * 0.42, a0, a1, 24, o, r * 0.24, true)
+				draw_arc(c, r * 0.42, a0, a1, 24, col, r * 0.13, true)
+				var ta := a0 if back else a1
+				var tip := c + Vector2(cos(ta), sin(ta)) * r * 0.42
+				var tdir := Vector2(sin(ta), -cos(ta)) if back else Vector2(-sin(ta), cos(ta))
+				var nrm := Vector2(cos(ta), sin(ta))
+				_tri(PackedVector2Array([tip + nrm * r * 0.24, tip - nrm * r * 0.24, tip + tdir * r * 0.32]))
+			"bike":
+				draw_circle(c + Vector2(-r * 0.45, r * 0.25), r * 0.3, o)
+				draw_circle(c + Vector2(r * 0.45, r * 0.25), r * 0.3, o)
+				draw_circle(c + Vector2(-r * 0.45, r * 0.25), r * 0.16, col)
+				draw_circle(c + Vector2(r * 0.45, r * 0.25), r * 0.16, col)
+				draw_line(c + Vector2(-r * 0.45, r * 0.25), c + Vector2(-r * 0.05, -r * 0.15), o, r * 0.18)
+				draw_line(c + Vector2(-r * 0.05, -r * 0.15), c + Vector2(r * 0.45, r * 0.25), o, r * 0.18)
+				draw_line(c + Vector2(r * 0.2, -r * 0.35), c + Vector2(r * 0.45, r * 0.25), o, r * 0.14)
+			"rider":
+				draw_circle(c + Vector2(0, -r * 0.2), r * 0.42, o)
+				draw_circle(c + Vector2(0, -r * 0.2), r * 0.32, col)
+				draw_colored_polygon(PackedVector2Array([c + Vector2(0, -r * 0.3), c + Vector2(r * 0.34, -r * 0.26), c + Vector2(r * 0.3, -r * 0.06), c + Vector2(0, -r * 0.08)]), o)
+				draw_rect(Rect2(c + Vector2(-r * 0.4, r * 0.25), Vector2(r * 0.8, r * 0.4)), o)
+			"trophy":
+				_rect(Rect2(c + Vector2(-r * 0.35, -r * 0.5), Vector2(r * 0.7, r * 0.5)))
+				_rect(Rect2(c + Vector2(-r * 0.08, 0), Vector2(r * 0.16, r * 0.3)))
+				_rect(Rect2(c + Vector2(-r * 0.3, r * 0.3), Vector2(r * 0.6, r * 0.16)))
+			"gift":
+				_rect(Rect2(c + Vector2(-r * 0.45, -r * 0.15), Vector2(r * 0.9, r * 0.6)))
+				_rect(Rect2(c + Vector2(-r * 0.5, -r * 0.35), Vector2(r, r * 0.22)))
+				draw_rect(Rect2(c + Vector2(-r * 0.08, -r * 0.35), Vector2(r * 0.16, r * 0.8)), UI.RED)
+			"sound", "music":
+				_rect(Rect2(c + Vector2(-r * 0.4, -r * 0.15), Vector2(r * 0.25, r * 0.3)))
+				_tri(PackedVector2Array([c + Vector2(-r * 0.2, -r * 0.15), c + Vector2(r * 0.15, -r * 0.45), c + Vector2(r * 0.15, r * 0.45), c + Vector2(-r * 0.2, r * 0.15)]))
+			"ghost":
+				draw_circle(c + Vector2(0, -r * 0.1), r * 0.4, col)
+				_rect(Rect2(c + Vector2(-r * 0.4, -r * 0.1), Vector2(r * 0.8, r * 0.5)))
+				draw_circle(c + Vector2(-r * 0.15, -r * 0.12), r * 0.08, o)
+				draw_circle(c + Vector2(r * 0.15, -r * 0.12), r * 0.08, o)
+	func _tri(p: PackedVector2Array) -> void:
+		var r := minf(size.x, size.y) * 0.5
+		var q := p.duplicate()
+		q.append(p[0])
+		draw_polyline(q, UI.OUT, maxf(3.0, r * 0.14), true)
+		draw_colored_polygon(p, col)
+	func _rect(rc: Rect2) -> void:
+		var r := minf(size.x, size.y) * 0.5
+		draw_rect(rc.grow(maxf(1.5, r * 0.06)), UI.OUT)
+		draw_rect(rc, col)

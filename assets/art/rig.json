@@ -1,0 +1,615 @@
+{
+  "format": 1,
+  "px_per_unit": 4.0,
+  "rear_hub": [
+    -46.0,
+    18.0
+  ],
+  "front_hub": [
+    46.0,
+    18.0
+  ],
+  "wheel_r": 21.0,
+  "fork_upper": 26.0,
+  "fork_lower": 24.0,
+  "limbs": {
+    "thigh": 20.0,
+    "shin": 21.0,
+    "upper_arm": 17.0,
+    "forearm": 18.0
+  },
+  "styles": {
+    "dirt": {
+      "swing_pivot": [
+        -8.0,
+        6.0
+      ],
+      "shock_top": [
+        -16.0,
+        -14.0
+      ],
+      "fork_top": [
+        30.0,
+        -24.0
+      ],
+      "grip": [
+        22.0,
+        -32.0
+      ],
+      "shock_bottom": [
+        -28.8999996185303,
+        12.6000003814697
+      ]
+    },
+    "snow": {
+      "swing_pivot": [
+        -8.0,
+        6.0
+      ],
+      "shock_top": [
+        -16.0,
+        -14.0
+      ],
+      "fork_top": [
+        30.0,
+        -24.0
+      ],
+      "grip": [
+        22.0,
+        -32.0
+      ],
+      "shock_bottom": [
+        -28.8999996185303,
+        12.6000003814697
+      ]
+    },
+    "scooter": {
+      "swing_pivot": [
+        -26.0,
+        8.0
+      ],
+      "fork_top": [
+        30.0,
+        -26.0
+      ],
+      "grip": [
+        22.0,
+        -34.0
+      ],
+      "shock_bottom": [
+        -37.0,
+        13.5
+      ]
+    },
+    "pizza": {
+      "swing_pivot": [
+        -26.0,
+        8.0
+      ],
+      "fork_top": [
+        30.0,
+        -26.0
+      ],
+      "grip": [
+        22.0,
+        -34.0
+      ],
+      "shock_bottom": [
+        -37.0,
+        13.5
+      ]
+    },
+    "chopper": {
+      "swing_pivot": [
+        -14.0,
+        8.0
+      ],
+      "fork_top": [
+        22.0,
+        -36.0
+      ],
+      "grip": [
+        8.0,
+        -42.0
+      ],
+      "shock_bottom": [
+        -31.6000003814697,
+        13.5
+      ]
+    },
+    "racer": {
+      "swing_pivot": [
+        -6.0,
+        6.0
+      ],
+      "shock_top": [
+        -14.0,
+        -12.0
+      ],
+      "fork_top": [
+        28.0,
+        -16.0
+      ],
+      "grip": [
+        24.0,
+        -26.0
+      ],
+      "shock_bottom": [
+        -28.0,
+        12.6000003814697
+      ]
+    },
+    "electric": {
+      "swing_pivot": [
+        -10.0,
+        6.0
+      ],
+      "shock_top": [
+        -18.0,
+        -12.0
+      ],
+      "fork_top": [
+        28.0,
+        -24.0
+      ],
+      "grip": [
+        22.0,
+        -32.0
+      ],
+      "shock_bottom": [
+        -29.8000011444092,
+        12.6000003814697
+      ]
+    },
+    "lunar": {
+      "swing_pivot": [
+        -10.0,
+        4.0
+      ],
+      "shock_top": [
+        -18.0,
+        -12.0
+      ],
+      "fork_top": [
+        28.0,
+        -22.0
+      ],
+      "grip": [
+        22.0,
+        -32.0
+      ],
+      "shock_bottom": [
+        -29.8000011444092,
+        11.7000007629395
+      ]
+    }
+  },
+  "rider_rest": {
+    "hip": [
+      -14.0,
+      -18.0
+    ],
+    "sh": [
+      -2.0,
+      -48.0
+    ],
+    "hd": [
+      4.0,
+      -65.0
+    ],
+    "g": [
+      22.0,
+      -32.0
+    ],
+    "pg": [
+      2.0,
+      8.0
+    ],
+    "kn": [
+      5.29585075378418,
+      -12.7397537231445
+    ],
+    "el": [
+      4.00024652481079,
+      -32.0941162109375
+    ],
+    "sh_far": [
+      -4.0,
+      -47.0
+    ],
+    "g_far": [
+      20.0,
+      -31.0
+    ],
+    "el_far": [
+      2.00024652481079,
+      -31.0941181182861
+    ]
+  },
+  "bikes": [
+    {
+      "id": "dusty",
+      "style": "dirt",
+      "c1": "ff7a1a",
+      "c2": "ffffff",
+      "c3": "2b2d3a"
+    },
+    {
+      "id": "zippy",
+      "style": "scooter",
+      "c1": "3ec7ff",
+      "c2": "ffe14d",
+      "c3": "27324a"
+    },
+    {
+      "id": "pizza",
+      "style": "pizza",
+      "c1": "e8352e",
+      "c2": "ffd23f",
+      "c3": "3a2a24"
+    },
+    {
+      "id": "thunder",
+      "style": "chopper",
+      "c1": "2d2f3d",
+      "c2": "c9ced9",
+      "c3": "ff4b3e"
+    },
+    {
+      "id": "frosty",
+      "style": "snow",
+      "c1": "e9f6ff",
+      "c2": "2f8fff",
+      "c3": "1d2a44"
+    },
+    {
+      "id": "bolt",
+      "style": "electric",
+      "c1": "b6ff3b",
+      "c2": "1b1f2a",
+      "c3": "00e0ff"
+    },
+    {
+      "id": "comet",
+      "style": "racer",
+      "c1": "7b3cff",
+      "c2": "ffffff",
+      "c3": "ff3c8e"
+    },
+    {
+      "id": "lunar",
+      "style": "lunar",
+      "c1": "dfe6ee",
+      "c2": "ffb000",
+      "c3": "3b4a63"
+    }
+  ],
+  "riders": [
+    {
+      "id": "max",
+      "design": "stripe",
+      "small": false,
+      "head": "",
+      "suit": "1f6fff",
+      "suit2": "ffffff",
+      "helmet": "ff7a1a",
+      "helm2": "ffffff",
+      "visor": "1c2433",
+      "skin": "f1c27d"
+    },
+    {
+      "id": "luna",
+      "design": "star",
+      "small": false,
+      "head": "",
+      "suit": "9b4dff",
+      "suit2": "ffd1f5",
+      "helmet": "ff6fcf",
+      "helm2": "ffffff",
+      "visor": "2a1d3a",
+      "skin": "c68642"
+    },
+    {
+      "id": "pip",
+      "design": "dots",
+      "small": true,
+      "head": "",
+      "suit": "39c36b",
+      "suit2": "ffe14d",
+      "helmet": "ffe14d",
+      "helm2": "39c36b",
+      "visor": "1c3326",
+      "skin": "ffdbac"
+    },
+    {
+      "id": "rocco",
+      "design": "flame",
+      "small": false,
+      "head": "",
+      "suit": "2b2b2b",
+      "suit2": "ff3b30",
+      "helmet": "ff3b30",
+      "helm2": "111111",
+      "visor": "ffcc00",
+      "skin": "8d5524"
+    },
+    {
+      "id": "kiko",
+      "design": "tiger",
+      "small": false,
+      "head": "",
+      "suit": "ff8a00",
+      "suit2": "1b1b1b",
+      "helmet": "ffffff",
+      "helm2": "ff8a00",
+      "visor": "ff4d6d",
+      "skin": "e0ac69"
+    },
+    {
+      "id": "nova",
+      "design": "bolt",
+      "small": false,
+      "head": "",
+      "suit": "00c2c7",
+      "suit2": "ffffff",
+      "helmet": "20233a",
+      "helm2": "00f0ff",
+      "visor": "00f0ff",
+      "skin": "f1c27d"
+    },
+    {
+      "id": "bruno",
+      "design": "stripe",
+      "small": false,
+      "head": "",
+      "suit": "7a4a2a",
+      "suit2": "f4d35e",
+      "helmet": "f4d35e",
+      "helm2": "7a4a2a",
+      "visor": "2a1d10",
+      "skin": "c68642"
+    },
+    {
+      "id": "zed",
+      "design": "astro",
+      "small": false,
+      "head": "",
+      "suit": "f2f4f7",
+      "suit2": "ff6b00",
+      "helmet": "f2f4f7",
+      "helm2": "ff6b00",
+      "visor": "ffd166",
+      "skin": "ffdbac"
+    },
+    {
+      "id": "bones",
+      "design": "stripe",
+      "small": false,
+      "head": "skull",
+      "suit": "2b2d36",
+      "suit2": "f4f1e8",
+      "helmet": "f4f1e8",
+      "helm2": "f4f1e8",
+      "visor": "111111",
+      "skin": "f4f1e8"
+    },
+    {
+      "id": "jack",
+      "design": "stripe",
+      "small": false,
+      "head": "pumpkin",
+      "suit": "3f2a5a",
+      "suit2": "ff8a1a",
+      "helmet": "ff8a1a",
+      "helm2": "3f7f3a",
+      "visor": "2a1600",
+      "skin": "ff8a1a"
+    },
+    {
+      "id": "zorp",
+      "design": "stripe",
+      "small": true,
+      "head": "alien",
+      "suit": "5b2bd6",
+      "suit2": "b6ff4d",
+      "helmet": "7ed957",
+      "helm2": "b6ff4d",
+      "visor": "111111",
+      "skin": "7ed957"
+    },
+    {
+      "id": "robo",
+      "design": "stripe",
+      "small": false,
+      "head": "robot",
+      "suit": "6b7280",
+      "suit2": "00f0ff",
+      "helmet": "b8c2cc",
+      "helm2": "00f0ff",
+      "visor": "00f0ff",
+      "skin": "b8c2cc"
+    },
+    {
+      "id": "kage",
+      "design": "stripe",
+      "small": false,
+      "head": "ninja",
+      "suit": "23252e",
+      "suit2": "ff3b30",
+      "helmet": "23252e",
+      "helm2": "ff3b30",
+      "visor": "111111",
+      "skin": "f1c27d"
+    },
+    {
+      "id": "jolly",
+      "design": "stripe",
+      "small": false,
+      "head": "jolly",
+      "suit": "e63946",
+      "suit2": "ffffff",
+      "helmet": "e63946",
+      "helm2": "ffffff",
+      "visor": "111111",
+      "skin": "ffdbac"
+    },
+    {
+      "id": "clucky",
+      "design": "stripe",
+      "small": true,
+      "head": "chicken",
+      "suit": "ffd23f",
+      "suit2": "ffffff",
+      "helmet": "ffffff",
+      "helm2": "e63946",
+      "visor": "111111",
+      "skin": "ffffff"
+    },
+    {
+      "id": "lance",
+      "design": "stripe",
+      "small": false,
+      "head": "knight",
+      "suit": "8a94a3",
+      "suit2": "e63946",
+      "helmet": "c0c7d1",
+      "helm2": "e63946",
+      "visor": "111111",
+      "skin": "c0c7d1"
+    }
+  ],
+  "worlds": [
+    {
+      "id": "canyon",
+      "shape": "mesa",
+      "sky": [
+        "b83a1b",
+        "ffcf6a"
+      ],
+      "sun": "fff0b0",
+      "sun_x": 0.699999988079071,
+      "night": false,
+      "layers": [
+        "f9ba64",
+        "f5ab60",
+        "d87d43",
+        "aa522d"
+      ],
+      "g_top": "ffd27a",
+      "g_edge": "e0943f",
+      "g_body": "8c4526",
+      "g_dark": "4a2112",
+      "pattern": "strata"
+    },
+    {
+      "id": "bay",
+      "shape": "islands",
+      "sky": [
+        "1a8fe0",
+        "d6f6ff"
+      ],
+      "sun": "ffffff",
+      "sun_x": 0.25,
+      "night": false,
+      "layers": [
+        "bae9f6",
+        "a6e0ef",
+        "71c9b6",
+        "40a88f"
+      ],
+      "g_top": "ffe7a8",
+      "g_edge": "e9c272",
+      "g_body": "d9a45e",
+      "g_dark": "b17d40",
+      "pattern": "pebbles"
+    },
+    {
+      "id": "frost",
+      "shape": "peaks",
+      "sky": [
+        "3d7fd0",
+        "f3e6ff"
+      ],
+      "sun": "ffffff",
+      "sun_x": 0.699999988079071,
+      "night": false,
+      "layers": [
+        "e2e2fa",
+        "d6dff6",
+        "acc4e5",
+        "819fca"
+      ],
+      "g_top": "ffffff",
+      "g_edge": "cfe6ff",
+      "g_body": "8fb3d9",
+      "g_dark": "5f84b0",
+      "pattern": "ice"
+    },
+    {
+      "id": "spooky",
+      "shape": "spooky",
+      "sky": [
+        "120a28",
+        "c0507a"
+      ],
+      "sun": "fff6c9",
+      "sun_x": 0.75,
+      "night": true,
+      "layers": [
+        "8a416e",
+        "653666",
+        "42254d",
+        "231433"
+      ],
+      "g_top": "6bbf59",
+      "g_edge": "3f7f3a",
+      "g_body": "3b2c4f",
+      "g_dark": "251a33",
+      "pattern": "graves"
+    },
+    {
+      "id": "neon",
+      "shape": "city",
+      "sky": [
+        "070a22",
+        "ff4fa8"
+      ],
+      "sun": "ff5fd2",
+      "sun_x": 0.5,
+      "night": true,
+      "layers": [
+        "aa3c8a",
+        "6e2e74",
+        "422057",
+        "1d1338"
+      ],
+      "g_top": "ff3fd8",
+      "g_edge": "00f0ff",
+      "g_body": "27264a",
+      "g_dark": "17162e",
+      "pattern": "tiles"
+    },
+    {
+      "id": "moon",
+      "shape": "craters",
+      "sky": [
+        "05060f",
+        "1d2350"
+      ],
+      "sun": "8ec5ff",
+      "sun_x": 0.200000002980232,
+      "night": true,
+      "layers": [
+        "292e54",
+        "313657",
+        "2a2d48",
+        "202236"
+      ],
+      "g_top": "d9dbe6",
+      "g_edge": "aeb2c4",
+      "g_body": "8a8ea3",
+      "g_dark": "5c6075",
+      "pattern": "craters"
+    }
+  ]
+}
