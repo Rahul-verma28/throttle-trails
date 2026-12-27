@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Throttle Trails</title>
+<meta name="description" content="A 2D stunt-bike game for Android with 200 levels across six worlds. No ads, no purchases, works offline.">
+<meta name="theme-color" content="#20243a">
+<meta property="og:title" content="Throttle Trails">
+<meta property="og:description" content="A 2D stunt-bike game for Android with 200 levels across six worlds. No ads, no purchases, works offline.">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="scene">
+<nav class="bar" aria-label="Main">
+  
+  <a href="#worlds">Worlds</a>
+  <a href="#bikes">Bikes</a>
+  <a href="#controls">Controls</a>
+  <a href="privacy.html">Privacy</a>
+  <a href="terms.html">Terms</a>
+</nav>
+  <div class="pitch">
+    <h1 class="logo"><span class="a">Throttle</span> <span class="b">Trails</span></h1>
+    <p class="tag">A stunt-bike game with 200 levels. Holding the gas won't get you through them.</p>
+    <p class="status">In development for Android</p>
+  </div>
+  <img class="hero-bike" src="img/dusty.webp" width="440" height="409" alt="Max, in an orange and white helmet, on a dirt bike">
+</header>
+<main id="main">
+<section class="worlds" id="worlds">
+  <div class="lead">
+    <h2>One road, six worlds</h2>
+    <p>The whole game sits on one map you can drag from end to end. Each world starts as hard as the last one finished.</p>
+  </div>
+  <ol class="trail">
+  <li class="stop" style="--edge:#ffce73">
+    <svg class="road" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="e" d="M54 50 C54 74 50 78 50 100"/><path class="r" d="M54 50 C54 74 50 78 50 100"/><path class="d" d="M54 50 C54 74 50 78 50 100"/></svg>
+    <div class="in">
+      <div class="pic"><img src="img/world-1.webp" width="1280" height="576" alt="A rider in the air above orange canyon cliffs, following a line of coins"></div>
+      <div class="num" aria-hidden="true">1</div>
+      <div class="txt"><h3>Sunrise Canyon</h3><p class="count">40 levels</p><p>Mesas, ramps, loops and the first saw gates. This is where you learn that the brake is not optional.</p></div>
+    </div>
+  </li>
+  <li class="stop" style="--edge:#e9c272">
+    <svg class="road" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="e" d="M50 0 C50 22 46 26 46 50 C46 74 50 78 50 100"/><path class="r" d="M50 0 C50 22 46 26 46 50 C46 74 50 78 50 100"/><path class="d" d="M50 0 C50 22 46 26 46 50 C46 74 50 78 50 100"/></svg>
+    <div class="in">
+      <div class="pic"><img src="img/world-2.webp" width="1280" height="576" alt="A rider on a beach road with a spinning saw in the air ahead" loading="lazy"></div>
+      <div class="num" aria-hidden="true">2</div>
+      <div class="txt"><h3>Palm Bay</h3><p class="count">35 levels</p><p>Water to clear, and saws that swing up and down on their own time.</p></div>
+    </div>
+  </li>
+  <li class="stop" style="--edge:#cfe6ff">
+    <svg class="road" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="e" d="M50 0 C50 22 54 26 54 50 C54 74 50 78 50 100"/><path class="r" d="M50 0 C50 22 54 26 54 50 C54 74 50 78 50 100"/><path class="d" d="M50 0 C50 22 54 26 54 50 C54 74 50 78 50 100"/></svg>
+    <div class="in">
+      <div class="pic"><img src="img/world-3.webp" width="1280" height="576" alt="A rider launching off a snowy ramp between white mountains" loading="lazy"></div>
+      <div class="num" aria-hidden="true">3</div>
+      <div class="txt"><h3>Frostbite Peaks</h3><p class="count">35 levels</p><p>Less grip. Icicles drop from above and snowballs roll at you.</p></div>
+    </div>
+  </li>
+  <li class="stop" style="--edge:#6bbf59">
+    <svg class="road" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="e" d="M50 0 C50 22 46 26 46 50 C46 74 50 78 50 100"/><path class="r" d="M50 0 C50 22 46 26 46 50 C46 74 50 78 50 100"/><path class="d" d="M50 0 C50 22 46 26 46 50 C46 74 50 78 50 100"/></svg>
+    <div class="in">
+      <div class="pic"><img src="img/world-4.webp" width="1280" height="576" alt="A skeleton rider climbing a green ramp under a purple night sky" loading="lazy"></div>
+      <div class="num" aria-hidden="true">4</div>
+      <div class="txt"><h3>Spooky Hollow</h3><p class="count">30 levels</p><p>Ghosts drift across the road, and the jumps land between spikes and pumpkins.</p></div>
+    </div>
+  </li>
+  <li class="stop" style="--edge:#00e5f5">
+    <svg class="road" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="e" d="M50 0 C50 22 54 26 54 50 C54 74 50 78 50 100"/><path class="r" d="M50 0 C50 22 54 26 54 50 C54 74 50 78 50 100"/><path class="d" d="M50 0 C50 22 54 26 54 50 C54 74 50 78 50 100"/></svg>
+    <div class="in">
+      <div class="pic"><img src="img/world-5.webp" width="1280" height="576" alt="A rider in the air above glowing rooftops with TNT below" loading="lazy"></div>
+      <div class="num" aria-hidden="true">5</div>
+      <div class="txt"><h3>Neon Rooftops</h3><p class="count">30 levels</p><p>City roofs, moving belts and a lot of TNT.</p></div>
+    </div>
+  </li>
+  <li class="stop" style="--edge:#c3c7d8">
+    <svg class="road" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="e" d="M50 0 C50 22 46 26 46 50"/><path class="r" d="M50 0 C50 22 46 26 46 50"/><path class="d" d="M50 0 C50 22 46 26 46 50"/></svg>
+    <div class="in">
+      <div class="pic"><img src="img/world-6.webp" width="1280" height="576" alt="An astronaut rider leaving a ramp above a dark crater" loading="lazy"></div>
+      <div class="num" aria-hidden="true">6</div>
+      <div class="txt"><h3>Moon Base</h3><p class="count">30 levels</p><p>Low gravity. Every jump hangs, so you have to plan the landing long before it comes.</p></div>
+    </div>
+  </li>
+  </ol>
+</section>
+<section class="garage" id="bikes">
+  <div class="lead">
+    <h2>Eight bikes, sixteen riders</h2>
+    <p>Buy them with coins you pick up on the road. Every bike rides differently, and each one can be upgraded.</p>
+  </div>
+  <ul class="bikes">
+  <li><div class="ride"><img src="img/dusty.webp" width="440" height="409" loading="lazy" alt="Max riding Dusty"></div><h3>Dusty</h3><p>Trusty dirt bike. Good at everything.</p></li>
+  <li><div class="ride"><img src="img/zippy.webp" width="440" height="409" loading="lazy" alt="Pip riding Zippy"></div><h3>Zippy</h3><p>Tiny scooter. Flips super fast, slower on the ground.</p></li>
+  <li><div class="ride"><img src="img/pizza.webp" width="440" height="409" loading="lazy" alt="Clucky riding Pizza Rocket"></div><h3>Pizza Rocket</h3><p>Hot pizza delivery, with extra grip for steep hills.</p></li>
+  <li><div class="ride"><img src="img/thunder.webp" width="440" height="409" loading="lazy" alt="Rocco riding Thunder"></div><h3>Thunder</h3><p>Heavy chopper. Very fast and stable, slow flips.</p></li>
+  <li><div class="ride"><img src="img/frosty.webp" width="440" height="409" loading="lazy" alt="Luna riding Frosty"></div><h3>Frosty</h3><p>Studded tyres. Grips on ice like it's sand.</p></li>
+  <li><div class="ride"><img src="img/bolt.webp" width="440" height="409" loading="lazy" alt="Nova riding Bolt"></div><h3>Bolt</h3><p>Electric. Instant power and a quiet hum.</p></li>
+  <li><div class="ride"><img src="img/comet.webp" width="440" height="409" loading="lazy" alt="Bones riding Comet"></div><h3>Comet</h3><p>Race bike with the highest top speed in the game.</p></li>
+  <li><div class="ride"><img src="img/lunar.webp" width="440" height="409" loading="lazy" alt="Captain Zed riding Lunar Hopper"></div><h3>Lunar Hopper</h3><p>Space bike. Floaty jumps and the fastest flips.</p></li>
+  </ul>
+</section>
+<section class="controls" id="controls">
+  <div class="lead">
+    <h2>Gas, brake, and lean before you land</h2>
+    <dl>
+      <dt>Classic</dt><dd>Four touch buttons. The bike won't level itself in the air, so the landing is up to you.</dd>
+      <dt>Easy Ride</dt><dd>The gas is automatic and the bike helps you stay level. Good for younger players.</dd>
+      <dt>Tilt</dt><dd>Turn it on in Settings and lean by turning the phone like a steering wheel.</dd>
+    </dl>
+  </div>
+</section>
+<section class="quiet">
+  <div class="lead">
+    <div>
+      <h2>No ads. Nothing to buy. No internet needed.</h2>
+      <p style="margin-top:18px">Your progress stays on your phone, and the game has no way to send it anywhere. The <a href="privacy.html">privacy policy</a> is short because of that.</p>
+    </div>
+    <img src="img/superman.webp" width="660" height="566" loading="lazy" alt="Kiko, in a tiger helmet, doing a superman trick over a dirt bike">
+  </div>
+</section>
+</main>
+<footer><div class="in">
+  <p>Throttle Trails, a game by Rahul Verma</p>
+  <a href="privacy.html">Privacy policy</a>
+  <a href="terms.html">Terms of use</a>
+  <a href="https://github.com/Rahul-verma28/throttle-trails">Code on GitHub</a>
+</div></footer>
+</body>
+</html>
