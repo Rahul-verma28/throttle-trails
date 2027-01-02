@@ -5,7 +5,7 @@ An original 2D physics stunt-bike game for Android, made with Godot 4.7.2.
 - 200 levels across 6 worlds, on one connected map
 - Bikes with upgrades, and 16 riders
 - Touch buttons, optional tilt steering, and an Easy Ride mode
-- Works offline and collects no personal data
+- Works offline. Online, it shows child-safe, non-personalised AdMob ads between levels (see the privacy policy)
 
 Website: https://rahul-verma28.github.io/throttle-trails/
 

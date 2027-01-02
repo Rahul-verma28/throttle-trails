@@ -1,5 +1,17 @@
 ; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
 config_version=5
+
+[admob]
+
+general/android/app_id="ca-app-pub-9206798746776764~1397675553"
+general/ios/enabled=false
 
 [application]
 
@@ -13,6 +25,7 @@ config/icon="res://icon.svg"
 Save="*res://scripts/autoload/save.gd"
 Db="*res://scripts/autoload/db.gd"
 Sfx="*res://scripts/autoload/sfx.gd"
+Ads="*res://scripts/autoload/ads.gd"
 
 [display]
 
@@ -22,19 +35,23 @@ window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 window/handheld/orientation=4
 
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/admob/plugin.cfg", "res://addons/tt_android/plugin.cfg")
+
 [input_devices]
 
-pointing/emulate_touch_from_mouse=true
 sensors/enable_accelerometer=true
 sensors/enable_gravity=true
+pointing/emulate_touch_from_mouse=true
 
 [physics]
 
 common/physics_ticks_per_second=120
 common/max_physics_steps_per_frame=12
-common/physics_interpolation=true
 2d/default_gravity=1500.0
 2d/solver/solver_iterations=24
+common/physics_interpolation=true
 
 [rendering]
 

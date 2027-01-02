@@ -422,6 +422,23 @@ func show_results(r: Dictionary) -> void:
 	var cl := UI.label("+0", 40, UI.YELLOW, 10)
 	crow.add_child(cl)
 	v.add_child(crow)
+	if not game.autoplay:
+		Ads.level_finished()
+	if int(r.reward) > 0 and Ads.rewarded_ready():
+		crow.add_theme_constant_override("separation", 14)
+		var bx := UI.icon_text_button("play", "AD: x2 COINS", UI.PURPLE, Vector2(280, 68), 26)
+		crow.add_child(bx)
+		bx.pressed.connect(func():
+			bx.disabled = true
+			var ok: bool = await Ads.rewarded()
+			if not is_instance_valid(bx):
+				return
+			bx.visible = false
+			if ok:
+				Save.add_coins(r.reward)
+				Save.save_game()
+				cl.text = "+%d" % (int(r.reward) * 2)
+				Sfx.play("unlock", -4.0))
 	var brow := HBoxContainer.new()
 	brow.alignment = BoxContainer.ALIGNMENT_CENTER
 	brow.add_theme_constant_override("separation", 16)

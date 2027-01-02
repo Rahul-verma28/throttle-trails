@@ -247,3 +247,7 @@ How to rebuild: `tools/blender/README.md`. Plan and stages: `docs/ART_PIPELINE_P
 - Map: `scripts/ui/level_select.gd`. Everything is laid out from `STEP`, `GAP` and `_stop_pos()`.
 - Heads: `tools/blender/tt_heads.py` (one function per rider) and `tt_shell.py`; moving bits in `SpriteRiderArt.Face`.
 - Run the finger test after any menu change (see `docs/PROGRESS.md`, round 10).
+
+## Round 11 (2027-01-02): ads and Play Store
+Read "Round 11" in docs/PROGRESS.md first. Ads rules live in `scripts/autoload/ads.gd`; change `website/privacy.html` with them.
+Never tap real ads: test with a debug build. Play Console and AdMob belong to the owner's account (Renvix.tech).

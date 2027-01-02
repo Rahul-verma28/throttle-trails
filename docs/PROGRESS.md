@@ -195,3 +195,14 @@ one connected map to scroll through, better helmets.
 - **Finger test**: `scripts/tools/ui_test.tscn` drags and taps through the map, worlds, shop, settings and achievements:
   `godot --path . --resolution 1600x720 res://scripts/tools/ui_test.tscn -- --no-gift [--shots-dir=DIR]`.
   `scripts/tools/engine_demo.tscn` plays every engine through the same ride for recording.
+
+## Round 11 (2027-01-02): AdMob ads and Play Store preparation
+- **Ads**: everything goes through `scripts/autoload/ads.gd`. Rewarded "AD: x2 COINS" on the results screen, and an
+  interstitial after NEXT (from 1-7, at most every 3rd finished level, 4 minutes apart, never 3 minutes after a video).
+  Never at launch or in a ride. Every player is treated as a child: child-directed, G-rated, no advertising-ID permissions
+  (`addons/tt_android` removes them). Debug builds use Google's test ads; only release builds use the real units.
+  `--fake-ads` tries the coin button on a PC.
+- **Add-on**: Poing Godot AdMob 5.1.0 (MIT) in `addons/admob`, iOS files left out and their auto-download switched off.
+- **Release**: export preset "Android Release" makes `build/ThrottleTrails-release.aab`. Keystore fields stay empty in the repo.
+- **Store**: listing text, icon, banner and eight 16:9 screenshots in `store/` (Play refuses 1600x720, wider than 2:1).
+- **Privacy**: `website/privacy.html` describes the ads and must be live BEFORE the ads version is released.

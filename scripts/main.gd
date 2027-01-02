@@ -179,6 +179,8 @@ static func daily_race() -> Dictionary:
 		"done": int(Save.data.get("daily_race", -1)) == day}
 
 func _on_game_exit(action: String, w: int, l: int, challenge := {}) -> void:
+	if Ads.busy():
+		return
 	match action:
 		"restart":
 			start_level(w, l, false, challenge)
@@ -188,6 +190,7 @@ func _on_game_exit(action: String, w: int, l: int, challenge := {}) -> void:
 			if nl >= Db.level_count(w):
 				nl = 0
 				nw += 1
+			await Ads.maybe_break(w, l)
 			if nw < Db.worlds.size() and Save.is_level_unlocked(nw, nl):
 				start_level(nw, nl)
 			else:

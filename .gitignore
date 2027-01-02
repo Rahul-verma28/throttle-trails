@@ -1,7 +1,7 @@
 .godot/
 build/
 # Android build template: Godot > Project > Install Android Build Template recreates it
-android/
+/android/
 # Blender output: rebuilt with tools/blender (see its README)
 art_src/renders/
 __pycache__/

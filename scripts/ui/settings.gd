@@ -179,7 +179,7 @@ func _popup(title: String, body: String, buttons: Array) -> void:
 	UI.pop_in(p)
 
 func _credits() -> void:
-	_popup("CREDITS", "Throttle Trails — an original stunt-bike game.\n\nGame design, code and art: made with Godot Engine (MIT).\nSound effects: Kenney (CC0) — kenney.nl\nFonts: Fredoka and Nunito (SIL Open Font License).\nMusic: see CREDITS.md in the game files.\n\nThis game works offline and collects no personal data.", [["OK", UI.BLUE, Callable()]])
+	_popup("CREDITS", "Throttle Trails — an original stunt-bike game.\n\nGame design, code and art: made with Godot Engine (MIT).\nSound effects: Kenney (CC0) — kenney.nl\nFonts: Fredoka and Nunito (SIL Open Font License).\nMusic: see CREDITS.md in the game files.\n\nAds: Google AdMob, child-safe and not personalised. The game also works offline.\nPrivacy: rahul-verma28.github.io/throttle-trails", [["OK", UI.BLUE, Callable()]])
 
 func _reset() -> void:
 	_popup("RESET PROGRESS?", "This deletes all stars, coins, bikes and riders on this device. It cannot be undone.", [["CANCEL", UI.BLUE, Callable()], ["RESET", UI.RED, func():
